@@ -3,35 +3,35 @@
     "symbol": "ES",
     "name": "S&P 500 (ES)",
     "url": "https://k1rpapa.github.io/options-gex-radar/es.html",
-    "as_of_info": "Expiry: 12_18_26  |  As of: 11-27-2026",
-    "spot_price": 7197.0,
-    "zero_gamma": 7409.153,
-    "put_wall": 7000.0,
-    "call_wall": 7600.0,
-    "minor_put_wall": 7300.0,
-    "minor_call_wall": 7500.0,
+    "as_of_info": "Expiry: 12_18_26  |  As of: 11-29-2026",
+    "spot_price": 7308.0,
+    "zero_gamma": 7419.8617,
+    "put_wall": 7500.0,
+    "call_wall": 7400.0,
+    "minor_put_wall": 7000.0,
+    "minor_call_wall": 7600.0,
     "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -139.7726 / -1.9%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +10.71 / +0.1%）。現在の防衛ラインが機能中です。",
+    "ai_summary": "🇺🇸 S&P 500 (ES) 分析現在のスポット価格は 7308.0 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、価格変動が加速しやすい状態です。Zero-Gamma（市場の重心）は 7419.862 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（7419.862）よりも下にあり、Negative Gamma Regimeであるため、上値抵抗が強い状況です。ディーラーのデルタヘッジが価格変動を増幅させる傾向があるため、急な値動きに注意が必要です。Zero-Gammaは安定しているものの、このレジーム下では強力な抵抗線として機能する可能性が高いです。主要な"
   },
   "NQ": {
     "symbol": "NQ",
     "name": "NASDAQ 100 (NQ)",
     "url": "https://k1rpapa.github.io/options-gex-radar/nq.html",
-    "as_of_info": "Expiry: 12_18_26  |  As of: 11-27-2026",
-    "spot_price": 26107.5,
-    "zero_gamma": 26191.2057,
+    "as_of_info": "Expiry: 12_18_26  |  As of: 11-29-2026",
+    "spot_price": 26764.875,
+    "zero_gamma": 27069.6934,
     "put_wall": 28000.0,
     "call_wall": 28000.0,
     "minor_put_wall": 27000.0,
     "minor_call_wall": 27000.0,
     "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
     "is_positive_gamma": false,
-    "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -101.7093 / -0.4%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "alert_title": "ZG SHIFT: Zero-Gamma有意な変動検知",
+    "alert_text": "ZG SHIFT: Zero-Gamma有意な変動検知 ZGが +878.49 (+3.4%) シフト（26191.2 ➔ 27069.7）。ウォールの移動と防衛ラインを確認してください。",
+    "ai_summary": "💻 NASDAQ 100 (NQ) 分析現在のスポット価格は 26764.875 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、大きな価格変動に備える必要があります。Zero-Gammaは 27069.693 に位置しており、ZGアラートは「ZG SHIFT: Zero-Gamma有意な変動検知」を示しており、Zero-Gammaが3.4%も上昇しています。重力場の分析: スポット価格はZero-Gamma（27069.693）よりも下にあり、Negative Gamma Regimeであるため、依然として下落方向へのボラティリティが高い状態です。Zero-Gammaが有意に上昇（+3.4%）している点は注目に値します。これは市場の重心が上方にシフト"
   },
   "GC": {
     "symbol": "GC",
@@ -48,7 +48,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -21.6983 / -0.5%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🥇 ゴールド (GC) 分析現在のスポット価格は 3515.4 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、ボラティリティが高まりやすい状態です。Zero-Gammaは 3932.057 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（3932.057）から大きく下放れており、Negative Gamma Regimeであるため、強い下落モメンタムと高いボラティリティが予想されます。Zero-Gamma自体は安定していますが、現在の価格水準とは乖離が大きい状況です。主要な抵抗線（Call Wall）: 最も近いCall Wallは 3800.0（Call G"
   },
   "SI": {
     "symbol": "SI",
@@ -65,7 +65,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.15 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🥈 シルバー (SI) 分析現在のスポット価格は 43.71 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、価格の変動が大きくなりやすい状態です。Zero-Gammaは 45.62 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（45.62）よりも下にあり、Negative Gamma Regimeであるため、上値が重く、下落方向へのボラティリティが高まる可能性があります。Zero-Gammaは安定しており、現状の価格水準に対して強い抵抗線として機能すると考えられます。主要な抵抗線（Call Wall）: 最も近いCall Wallは 46.0（Call GE"
   },
   "PL": {
     "symbol": "PL",
@@ -82,41 +82,41 @@
     "is_positive_gamma": true,
     "alert_title": "ZG SHIFT: Zero-Gamma有意な変動検知",
     "alert_text": "ZG SHIFT: Zero-Gamma有意な変動検知 ZGが +79.47 (+4.7%) シフト（1676.9 ➔ 1756.3）。ウォールの移動と防衛ラインを確認してください。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "✨ プラチナ (PL) 分析現在のスポット価格は 1759.7 です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあります。Zero-Gammaは 1756.322 に位置しており、ZGアラートは「ZG SHIFT: Zero-Gamma有意な変動検知」を示しており、Zero-Gammaが4.7%も上昇しています。重力場の分析: Positive Gamma Regimeであるため、価格変動は抑制され、Zero-Gammaが引力点として機能します。スポット価格はZero-Gamma（1756.322）のすぐ上に位置しており、このレベルが強いサポートとなる可能性があります。Zero-Gammaが4.7%と大きく上昇しているのは重要なシグナルで、市場の重心が上方にシ"
   },
   "CL": {
     "symbol": "CL",
     "name": "原油 WTI (CL)",
     "url": "https://k1rpapa.github.io/options-gex-radar/cl.html",
-    "as_of_info": "Expiry: 12_16_26  |  As of: 11-27-2026",
-    "spot_price": 84.52,
-    "zero_gamma": 84.5283,
+    "as_of_info": "Expiry: 12_16_26  |  As of: 11-29-2026",
+    "spot_price": 83.08,
+    "zero_gamma": 82.9429,
     "put_wall": 75.0,
     "call_wall": 90.0,
     "minor_put_wall": 80.0,
-    "minor_call_wall": 100.0,
-    "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
-    "is_positive_gamma": false,
-    "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.6279 / -0.7%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "minor_call_wall": 85.0,
+    "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
+    "is_positive_gamma": true,
+    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
+    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（83.08）がZG（82.94）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
+    "ai_summary": "🛢️ 原油 (CL) 分析現在のスポット価格は 83.08 です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあります。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。Zero-Gammaは 82.943 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、レンジ相場になりやすくなったことを示唆します。Zero-Gamma（82.943）は価格の引力点として機能し、価格をそのレベルに引き戻す傾向があります。現在のスポット価格（83.08）はZero-Gammaのすぐ上に位置しており、このレベルが強"
   },
   "NG": {
     "symbol": "NG",
     "name": "天然ガス (NG)",
     "url": "https://k1rpapa.github.io/options-gex-radar/ng.html",
-    "as_of_info": "Expiry: 12_28_26  |  As of: 11-27-2026",
-    "spot_price": 3.6585,
-    "zero_gamma": 3.5416,
+    "as_of_info": "Expiry: 12_28_26  |  As of: 11-29-2026",
+    "spot_price": 3.491,
+    "zero_gamma": 3.512,
     "put_wall": 3.2,
     "call_wall": 3.7,
-    "minor_put_wall": 3.25,
-    "minor_call_wall": 4.5,
-    "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
-    "is_positive_gamma": true,
-    "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0593 / +1.7%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "minor_put_wall": 2.75,
+    "minor_call_wall": 4.0,
+    "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
+    "is_positive_gamma": false,
+    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
+    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（3.49）がZG（3.51）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
+    "ai_summary": "🔥 天然ガス (NG) 分析現在のスポット価格は 3.491 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE（ボラ拡大警戒）」を示している点です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、Zero-Gammaは 3.512 に位置しています。重力場の分析: ガンマ・レジームがNEGATIVEに転換したことは非常に重要で、市場の変動性が急激に高まる可能性を示唆しています。このレジームでは、Zero-Gamma（3.512）を価格がブレイクすると、その動きが加速する傾向があります。現在のスポット価格（3.491）はZero-Gammaのすぐ下に位置しており、上値が重い展開が予想されます。主要な抵"
   },
   "HG": {
     "symbol": "HG",
@@ -133,7 +133,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0147 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🧱 銅 (HG) 分析現在のスポット価格は 5.601 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、価格変動が大きくなりやすい状態です。Zero-Gammaは 5.887 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（5.887）よりも下にあり、Negative Gamma Regimeであるため、上値抵抗が強く、下落方向へのボラティリティが高まる可能性があります。Zero-Gammaは安定しており、現在の価格水準に対して強い抵抗線として機能すると考えられます。主要な抵抗線（Call Wall）: 最も近いCall Wallは 6.0（Call GEX: "
   },
   "ZS": {
     "symbol": "ZS",
@@ -150,7 +150,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（1230.0）がZG（1217.7）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🌱 大豆 (ZS) 分析現在のスポット価格は 1230.0 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、Zero-Gammaは 1217.699 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、Zero-Gamma（1217.699）が価格の引力点として機能し、価格をそのレベルに引き戻す傾向があることを示唆します。現在のスポット価格（1230.0）はZero-Gammaより上に位置しており、Zero-Gammaがサポートとして機能する"
   },
   "ZC": {
     "symbol": "ZC",
@@ -167,7 +167,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（465.00）がZG（463.63）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🌽 トウモロコシ (ZC) 分析現在のスポット価格は 465.0 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、Zero-Gammaは 463.627 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、Zero-Gamma（463.627）が価格の引力点として機能し、価格をそのレベルに引き戻す傾向があることを示唆します。現在のスポット価格（465.0）はZero-Gammaのすぐ上に位置しており、Zero-Gammaが強力なサポートとして"
   },
   "ZW": {
     "symbol": "ZW",
@@ -184,7 +184,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（595.00）がZG（603.98）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🌾 小麦 (ZW) 分析現在のスポット価格は 595.0 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE（ボラ拡大警戒）」を示している点です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、Zero-Gammaは 603.976 に位置しています。重力場の分析: ガンマ・レジームがNEGATIVEに転換したことは非常に重要で、市場の変動性が急激に高まる可能性を示唆しています。このレジームでは、Zero-Gamma（603.976）を価格がブレイクすると、その動きが加速する傾向があります。現在のスポット価格（595.0）はZero-Gammaのすぐ下に位置しており、上値が重い展開が予想されます。主要"
   },
   "SB": {
     "symbol": "SB",
@@ -201,7 +201,7 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0464 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🍬 砂糖 (SB) 分析現在のスポット価格は 20.24 です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、価格変動が抑制されやすい状態です。Zero-Gammaは 18.08 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: Positive Gamma Regimeであるため、価格変動は抑制され、Zero-Gamma（18.08）が価格の引力点として機能します。現在のスポット価格（20.24）はZero-Gammaよりかなり上に位置しており、Zero-Gammaへの回帰圧力が存在する可能性があります。Zero-Gammaは安定しており、今後のサポートレベルとして機能すると予想されます。主要な抵抗線（"
   },
   "CT": {
     "symbol": "CT",
@@ -218,7 +218,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（83.95）がZG（83.51）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🧵 コットン (CT) 分析現在のスポット価格は 83.95 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、Zero-Gammaは 83.513 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、Zero-Gamma（83.513）が価格の引力点として機能し、価格をそのレベルに引き戻す傾向があることを示唆します。現在のスポット価格（83.95）はZero-Gammaのすぐ上に位置しており、Zero-Gammaが強力なサポートとして機能する"
   },
   "CC": {
     "symbol": "CC",
@@ -235,7 +235,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0550 / +0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🍫 ココア (CC) 分析現在のスポット価格は 5271.0 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、価格変動が加速しやすい状態です。Zero-Gammaは 5282.241 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（5282.241）よりもわずかに下にあり、Negative Gamma Regimeであるため、上値抵抗が強く、ボラティリティが高い状態です。Zero-Gammaは安定しており、現在の価格水準に対して強い抵抗線として機能すると考えられます。主要な抵抗線（Call Wall）: 最も近いCall Wallは 5500.0（Call GE"
   },
   "KC": {
     "symbol": "KC",
@@ -252,7 +252,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.0729 / -0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "☕ コーヒー (KC) 分析現在のスポット価格は 268.53 です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、価格変動が大きくなりやすい状態です。Zero-Gammaは 279.3 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: スポット価格はZero-Gamma（279.3）よりもかなり下にあり、Negative Gamma Regimeであるため、上値抵抗が強く、下落方向へのボラティリティが高まる可能性があります。Zero-Gammaは安定しており、現在の価格水準に対して強い抵抗線として機能すると考えられます。主要な抵抗線（Call Wall）: 最も近いCall Wallは 300.0（C"
   },
   "HE": {
     "symbol": "HE",
@@ -269,7 +269,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（56.00）がZG（55.48）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🐷 豚肉 (HE) 分析現在のスポット価格は 56.0 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、Zero-Gammaは 55.479 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、Zero-Gamma（55.479）が価格の引力点として機能し、価格をそのレベルに引き戻す傾向があることを示唆します。現在のスポット価格（56.0）はZero-Gammaのすぐ上に位置しており、Zero-Gammaが強力なサポートとして機能する可能性が"
   },
   "LE": {
     "symbol": "LE",
@@ -286,7 +286,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（231.12）がZG（231.50）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "🐂 生牛 (LE) 分析現在のスポット価格は 231.125 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE（ボラ拡大警戒）」を示している点です。市場は現在、NEGATIVE GAMMA REGIME（パニック売り警戒）にあり、Zero-Gammaは 231.5 に位置しています。重力場の分析: ガンマ・レジームがNEGATIVEに転換したことは非常に重要で、市場の変動性が急激に高まる可能性を示唆しています。このレジームでは、Zero-Gamma（231.5）を価格がブレイクすると、その動きが加速する傾向があります。現在のスポット価格（231.125）はZero-Gammaのすぐ下に位置しており、上値が重い展開が予想されます。主要"
   },
   "DXY": {
     "symbol": "DXY",
@@ -303,23 +303,23 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.1605 / -0.2%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "ai_summary": "💵 ドルインデックス (DXY) 分析現在のスポット価格は 103.745 です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、価格変動が抑制されやすい状態です。Zero-Gammaは 100.042 に位置しており、ZGアラートは「ZG STABLE: 安定レジーム維持」を示しています。重力場の分析: Positive Gamma Regimeであるため、価格変動は抑制され、Zero-Gammaが引力点として機能します。現在のスポット価格（103.745）はZero-Gamma（100.042）よりもかなり上に位置しており、Zero-Gammaへの回帰圧力が存在する可能性があります。Zero-Gammaは安定しており、今後の強力なサポートレベルとして機能す"
   },
   "ZN": {
     "symbol": "ZN",
     "name": "米10年債 (ZN)",
     "url": "https://k1rpapa.github.io/options-gex-radar/zn.html",
-    "as_of_info": "Expiry: 02_19_27  |  As of: 11-27-2026",
+    "as_of_info": "Expiry: 02_19_27  |  As of: 11-29-2026",
     "spot_price": 106.5,
-    "zero_gamma": 106.6467,
+    "zero_gamma": 105.934,
     "put_wall": 104.5,
     "call_wall": 107.0,
     "minor_put_wall": 103.5,
     "minor_call_wall": 106.5,
-    "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
-    "is_positive_gamma": false,
-    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
-    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（106.50）がZG（106.65）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+    "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
+    "is_positive_gamma": true,
+    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
+    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（106.50）がZG（105.93）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
+    "ai_summary": "🇺🇸 米10年債 (ZN) 分析現在のスポット価格は 106.5 です。最も注目すべきは、ZGアラートが「REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE（押し目優位）」を示している点です。市場は現在、POSITIVE GAMMA REGIME（押し目買い優位）にあり、Zero-Gammaは 105.934 に位置しています。重力場の分析: ガンマ・レジームがPOSITIVEに転換したことは非常に重要です。これは市場の変動性が抑制され、Zero-Gamma（105.934）が価格の引力点として機能し、価格をそのレベルに引き戻す傾向があることを示唆します。現在のスポット価格（106.5）はZero-Gammaより上に位置しており、Zero-Gammaが強力なサポートとして機"
   }
 }
