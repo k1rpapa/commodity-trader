@@ -14,7 +14,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.14 / +0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🇺🇸 S&P 500 (ES) 分析現在価格: 7304.75 / Zero-Gamma: 7419.997レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。スポット価格がZero-Gammaを下回っており、マーケットメーカーのヘッジ行動が相場のボラティリティを拡大させるリスクが高い状態です。重力場の構造: 上値のレジスタンス（Call Wall）は7400〜7500に位置し、下値の強固なサポート（Put Wall）は7300および7500近辺に集中しています。トレード戦略: 現在地はPut Wall（7300）の直上に位置しています。この水準を維持できるうちは短期的反発狙いのデイトレードが可能ですが、7300を明確に下抜けた場合はネガティブガンマの加速による急落"
   },
   "NQ": {
     "symbol": "NQ",
@@ -31,7 +31,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG SHIFT: Zero-Gamma有意な変動検知",
     "alert_text": "ZG SHIFT: Zero-Gamma有意な変動検知 ZGが +878.49 (+3.4%) シフト（26191.2 ➔ 27069.7）。ウォールの移動と防衛ラインを確認してください。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "💻 NASDAQ 100 (NQ) 分析現在価格: 26764.875 / Zero-Gamma: 27069.693レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。さらにZero-Gammaが+3.4%（+878.488）と急変動しており、重力場のバランスが大きく変化しています。重力場の構造: 上値のCall Wallは27000および28000、下値のPut Wallも27000および28000に厚く築かれています。トレード戦略: Zero-Gammaの大幅な上方にスポット価格が位置しているため、ボラティリティの急拡大に注意が必要です。27000の壁を回復するまでは積極的な買いは控え、戻り売り（ショート）優位の戦略を推奨します。利確は下位サポートの手前、損切"
   },
   "GC": {
     "symbol": "GC",
@@ -48,7 +48,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（3783.4）がZG（3780.5）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🥇 ゴールド (GC) 分析現在価格: 3783.4 / Zero-Gamma: 3780.533レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。アラート「REGIME FLIP」によりポジティブガンマへ転換し、相場は安定に向かっています。重力場の構造: Call Wallは3900および4000に控え、Put Wallは3500〜3600と下方に十分なバッファがあります。トレード戦略: ポジティブガンマ環境下では、押し目買いが非常に有効です。現在のZero-Gamma（3780付近）が強力なサポートとして機能するため、この水準まで価格が押し戻された場面でのロング（買い）エントリーが狙い目です。損切りは直近のサポート割れに設定します。"
   },
   "SI": {
     "symbol": "SI",
@@ -65,7 +65,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（46.13）がZG（45.57）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🥈 シルバー (SI) 分析現在価格: 46.13 / Zero-Gamma: 45.572レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。ゴールド同様にレジームフリップが発生し、押し目買い優位の安定期に入っています。重力場の構造: 上値のCall Wallは60.0および70.0と遠く、下値は40.0〜55.0にPut Wallが広がっています。トレード戦略: スポット価格はZero-Gamma（45.57）の上に位置しており、レンジ内での底堅い値動きが期待できます。45.5〜46.0のサポート帯での押し目買いを基本とし、上値の節目である心理的・テクニカル抵抗手前での利確を目指しましょう。"
   },
   "PL": {
     "symbol": "PL",
@@ -82,7 +82,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +25.60 / +1.9%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "✨ プラチナ (PL) 分析現在価格: 1355.1 / Zero-Gamma: 1373.503レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。重力場の構造: Call Wallは1450〜1500、Put Wallは1300および1450に形成されています。トレード戦略: Zero-Gamma（1373）を下回る推移が続いており、ボラティリティに警戒が必要です。1300のPut Wallに向けた下落圧力が強いため、買い向かうのはリスクが高く、戻り売りを徹底するか、1300付近での値動きを確認してからの逆張り打診買いに留めるべきです。"
   },
   "CL": {
     "symbol": "CL",
@@ -99,7 +99,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.5659 / -0.7%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🛢️ 原油 (CL) 分析現在価格: 83.15 / Zero-Gamma: 84.454レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。安定レジームを維持しつつもネガティブガンマ圏に沈んでいます。重力場の構造: Call Wallは85.0および90.0、Put Wallは80.0および85.0に位置しています。トレード戦略: Zero-Gamma（84.45）を下回っているため、上値が重い展開です。85.0のCall Wallに向かう上昇は戻り売りの絶好の機会となります。80.0のPut Wallを割り込むと売りが加速するため、トレンドフォローのショート戦略が機能しやすい局面です。"
   },
   "NG": {
     "symbol": "NG",
@@ -116,7 +116,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（3.58）がZG（3.62）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🔥 天然ガス (NG) 分析現在価格: 3.584 / Zero-Gamma: 3.62レジーム: NEGATIVE GAMMA REGIME (ボラ拡大警戒)。「REGIME FLIP」によりネガティブガンマへ転換しました。重力場の構造: Call Wallは3.7〜4.0、Put Wallは3.2〜3.25に位置しています。トレード戦略: レジーム転換によってボラティリティが拡大しやすい状態です。Zero-Gamma（3.62）をレジスタンスとした戻り売りが有効です。下値は3.2のPut Wallまでの値幅があるため、ブレイクアウトを狙ったショート戦略も選択肢に入ります。"
   },
   "HG": {
     "symbol": "HG",
@@ -133,7 +133,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0066 / +0.1%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🧱 銅 (HG) 分析現在価格: 5.656 / Zero-Gamma: 5.877レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。重力場の構造: Call Wallは6.0〜7.0、Put Wallは5.25〜5.5に分厚く存在しています。トレード戦略: スポット価格がZero-Gamma（5.877）を大きく下回っており、ネガティブガンマ特有の値動きの荒さに注意が必要です。5.5のPut Wallが強力な防衛ラインとなるため、ここに近づいた際の反発狙い、あるいは5.877への回帰を狙った慎重なデイトレードが求められます。"
   },
   "ZS": {
     "symbol": "ZS",
@@ -150,7 +150,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（1230.0）がZG（1217.7）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🌱 大豆 (ZS) 分析現在価格: 1230.0 / Zero-Gamma: 1217.699レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。「REGIME FLIP」によりポジティブガンマへ移行しました。重力場の構造: Call Wallは1230〜1250、Put Wallは1200〜1250に位置しています。トレード戦略: ポジティブガンマ環境に転換したため、相場は安定感を増しています。Zero-Gamma（1217）および1200のPut Wallを下値支持線と見なし、この水準に近づいた場面では積極的に押し目買いを狙う戦略が有効です。"
   },
   "ZC": {
     "symbol": "ZC",
@@ -167,7 +167,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（460.00）がZG（464.30）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🌽 トウモロコシ (ZC) 分析現在価格: 460.0 / Zero-Gamma: 464.304レジーム: NEGATIVE GAMMA REGIME (ボラ拡大警戒)。レジームフリップによりネガティブガンマへ移行。重力場の構造: Call Wallは480〜500、Put Wallは450〜460に集中しています。トレード戦略: Zero-Gamma（464.3）の直下に位置し、Put Wall（460）の攻防となっています。460のサポートを維持できれば小幅な反発が狙えますが、下抜けた場合はネガティブガンマの作用で450のPut Wallへ向けて急落するリスクがあるため、損切りラインは厳格に設定してください。"
   },
   "ZW": {
     "symbol": "ZW",
@@ -184,7 +184,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG SHIFT: Zero-Gamma有意な変動検知",
     "alert_text": "ZG SHIFT: Zero-Gamma有意な変動検知 ZGが -21.1079 (-3.5%) シフト（603.80 ➔ 582.69）。ウォールの移動と防衛ラインを確認してください。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🌾 小麦 (ZW) 分析現在価格: 575.0 / Zero-Gamma: 582.693レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。Zero-Gammaが-3.5%（-21.108）と大きく低下しています。重力場の構造: Call Wallは630〜650、Put Wallは550〜600に位置しています。トレード戦略: Zero-Gammaの急低下とネガティブガンマの組み合わせにより、下方向への値動きが荒くなっています。550〜600のPut Wall帯が最終防衛線となるため、ここまでの下落余地を考慮しつつ、戻り売りを主体としたトレードが安全です。"
   },
   "SB": {
     "symbol": "SB",
@@ -201,7 +201,7 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0464 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🍬 砂糖 (SB) 分析現在価格: 20.24 / Zero-Gamma: 18.08レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。安定したレジームを維持しています。重力場の構造: Call Wallは20.0〜21.0、Put Wallは17.0〜18.0に位置しています。トレード戦略: スポット価格がZero-Gamma（18.08）を大きく上回っており、非常に安定した強気相場です。Call Wall（21.0）に向かって上昇圧力が働きやすいため、押し目（特に20.0近辺）でのロングエントリーが非常に有利です。"
   },
   "CT": {
     "symbol": "CT",
@@ -218,7 +218,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀",
     "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀 ZGが直近比較で +5.28 (+5.9%) 大幅変動（89.28 ➔ 94.56）。ZGが大幅に切り上がったため、SpotがNegative Gamma圏へ転落しやすく、ボラティリティ急拡大・下落スクイーズへの警戒が必要です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🧵 コットン (CT) 分析現在価格: 91.19 / Zero-Gamma: 94.561レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。アラート「ZG SPIKE ALERT」によりZero-Gammaが+5.9%急騰しています。重力場の構造: Call Wallは85.0〜90.0、Put Wallは80.0〜81.0に位置しています。トレード戦略: Zero-Gammaの急激な上昇に伴い、マーケットの力学が大きく変動しています。ネガティブガンマ環境下でボラティリティが非常に高まっているため、トレンドに逆らったポジションは避け、90.0のCall Wall突破を確認してからの順張り、または慎重なデイトレードに徹してください。"
   },
   "CC": {
     "symbol": "CC",
@@ -235,7 +235,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0550 / +0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🍫 ココア (CC) 分析現在価格: 5271.0 / Zero-Gamma: 5282.241レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。安定レジームを維持。重力場の構造: Call Wallは5500〜6000、Put Wallは4500〜5000に位置しています。トレード戦略: Zero-Gamma（5282）のすぐ下に位置しており、上値の5500 Call Wallに向けては買い戻しが入りやすい一方、下値は5000のPut Wallまで一定の距離があります。現在の水準からの押し目買いは5000防衛ラインを意識しつつ、深押しを避けた短期トレードが推奨されます。"
   },
   "KC": {
     "symbol": "KC",
@@ -252,7 +252,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.1624 / -0.1%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "☕ コーヒー (KC) 分析現在価格: 275.03 / Zero-Gamma: 278.348レジーム: NEGATIVE GAMMA REGIME (パニック売り警戒)。重力場の構造: Call Wallは290〜300、Put Wallは250〜260に厚く存在しています。トレード戦略: Zero-Gamma（278.3）の下方に位置しており、上値は重い展開です。下値の強固なサポートである260のPut Wallに向けて下落する圧力が強いため、ショートポジションの保有、もしくは260付近での反発狙いの指値待ちが最も合理的なアプローチです。"
   },
   "HE": {
     "symbol": "HE",
@@ -269,7 +269,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（60.02）がZG（59.42）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🐷 豚肉 (HE) 分析現在価格: 60.025 / Zero-Gamma: 59.422レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。レジームフリップを経てポジティブガンマへ移行。重力場の構造: Call Wallは56.0〜60.0、Put Wallは56.0〜60.0に拮抗しています。トレード戦略: スポット価格がZero-Gamma（59.42）および60.0の壁のわずか上方に位置しています。ポジティブガンマの安定性を活かし、60.0のサポートを確認した押し目買いが有効です。上下の壁が近接しているため、狭いレンジ内でのトレードを意識しましょう。"
   },
   "LE": {
     "symbol": "LE",
@@ -286,7 +286,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（231.12）がZG（231.50）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🐂 生牛 (LE) 分析現在価格: 231.125 / Zero-Gamma: 231.5レジーム: NEGATIVE GAMMA REGIME (ボラ拡大警戒)。レジームフリップによりネガティブガンマ圏に突入。重力場の構造: Call Wallは230.0〜236.0、Put Wallは220.0〜230.0に厚く形成されています。トレード戦略: Zero-Gamma（231.5）とスポット価格がほぼ同水準で拮抗していますが、ネガティブガンマのため上下どちらかに大きく振れやすい状態です。230.0のPut Wall/Call Wallの攻防に注目し、ブレイクした方向に追随するブレイクアウト戦略が有効です。"
   },
   "DXY": {
     "symbol": "DXY",
@@ -303,7 +303,7 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.1605 / -0.2%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "💵 ドルインデックス (DXY) 分析現在価格: 103.745 / Zero-Gamma: 100.042レジーム: POSITIVE GAMMA REGIME (押し目買い優位)。重力場の構造: Call Wallは103.0〜105.0、Put Wallは98.0〜100.0に位置しています。トレード戦略: スポット価格がZero-Gamma（100.04）を大きく上回っており、極めて強気かつ安定したレジームです。マーケットメーカーの買い支えが期待できるため、103.0近辺のCall Wall/サポート帯まで押し目を作った場面では、自信を持ってロングエントリーを行うことができます。"
   },
   "ZN": {
     "symbol": "ZN",
@@ -320,6 +320,6 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（106.00）がZG（106.35）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "[AI生成エラー] 制限超過またはAPIの仕様変更による一時的な障害です。詳細: 429 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay."
+    "ai_summary": "🇺🇸 米10年債 (ZN) 分析現在価格: 106.0 / Zero-Gamma: 106.355レジーム: NEGATIVE GAMMA REGIME (ボラ拡大警戒)。「REGIME FLIP」によりネガティブガンマへ転換しました。重力場の構造: Call Wallは107.0〜108.0、Put Wallは103.5〜104.5に巨大なボリューム（-1136超）で集中しています。トレード戦略: レジーム転換によりボラティリティの拡大に警戒が必要です。下値の104.5および103.5には歴史的な規模のPut Wallが存在するため、仮にパニック売りで急落したとしても、このサポート帯に到達した際は強力な買い支え（リバウンド）が発生する確率が高いため、そこを狙った買い戦略が非常に有効です。"
   }
 }
