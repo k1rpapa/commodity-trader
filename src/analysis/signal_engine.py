@@ -245,7 +245,7 @@ def evaluate_asset(sym: str, cot_rows: list, gex_info: dict, price_info: dict) -
 
     if c_chg > 0 and m_chg < 0:
         score += 1.0
-        signals.append(f"【スマートマネー先回り】商業筋今週+{c_chg:,}枚買い増し / ファンド売り")
+        signals.append(f"【スマートマネー先回り】商業筋前回比+{c_chg:,}枚買い増し / ファンド売り")
 
     # 2. Larry Williams 2026 Mathematical Cycle & TDOW/TDOM Anomaly Engine
     larry_eval = evaluate_larry_forecast(sym, datetime.now(jst))
@@ -448,7 +448,8 @@ def evaluate_asset(sym: str, cot_rows: list, gex_info: dict, price_info: dict) -
             "managed_money_net": m_net,
             "commercial_weekly_chg": c_chg,
             "managed_money_weekly_chg": m_chg,
-            "bias": cot_bias
+            "bias": cot_bias,
+            "cot_lag_note": f"最新集計基準日: {cot_date}（CFTC週2回発表: 月曜時点➔水曜発表 / 水曜時点➔金曜発表、ラグ2営業日）"
         },
         "gex_summary": {
             "regime": regime,

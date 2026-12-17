@@ -194,21 +194,75 @@ def update_and_calculate_indices(force_refresh_history: bool = False):
                 except Exception as e:
                     print(f"    [Error] Dea zip {yr}: {e}")
 
-    # Fetch current week
-    print("[Info] Fetching latest week COT data...")
+    # Record cached latest dates before merging new release
+    cached_latest_by_sym = {}
+    for sym in TARGET_ASSETS:
+        if all_data[sym]:
+            cached_latest_by_sym[sym] = max(r["date"] for r in all_data[sym])
+
+    # Fetch current release (semi-weekly: Mon->Wed, Wed->Fri)
+    print("[Info] Fetching latest COT release data...")
     curr_disagg = fetch_url(CURRENT_DISAGG_URL)
+    latest_fetched_dates = []
     if curr_disagg:
         p_dis = parse_disagg_csv(curr_disagg.decode("utf-8", errors="ignore"), disagg_codes)
         for sym, rows in p_dis.items():
             all_data[sym].extend(rows)
+            for r in rows:
+                latest_fetched_dates.append(r["date"])
 
     curr_dea = fetch_url(CURRENT_DEA_URL)
     if curr_dea:
         p_dea = parse_dea_csv(curr_dea.decode("utf-8", errors="ignore"), dea_codes)
         for sym, rows in p_dea.items():
             all_data[sym].extend(rows)
+            for r in rows:
+                latest_fetched_dates.append(r["date"])
 
-    # Deduplicate & Compute 3-Year Rolling COT Index
+    # Gap-fill safeguard for semi-weekly releases:
+    # Only when a brand-new release date arrives AND the gap from the previous cached date
+    # exceeds 8 days (i.e. at least one semi-weekly release was skipped due to outage),
+    # backfill the current year's historical zip archive.
+    if not need_history and latest_fetched_dates:
+        latest_date_str = max(latest_fetched_dates)
+        try:
+            latest_dt = datetime.strptime(latest_date_str, "%Y-%m-%d").date()
+            needs_gap_fill = False
+            for sym in TARGET_ASSETS:
+                prev_cached = cached_latest_by_sym.get(sym)
+                if prev_cached and prev_cached < latest_date_str:
+                    prev_dt = datetime.strptime(prev_cached, "%Y-%m-%d").date()
+                    if (latest_dt - prev_dt).days > 8:
+                        needs_gap_fill = True
+                        break
+            if needs_gap_fill:
+                yr = latest_dt.year
+                print(f"[Info] Detected >8-day gap in COT cache. Backfilling {yr} historical archives...")
+                disagg_content = fetch_url(HISTORICAL_DISAGG_ZIP.format(year=yr))
+                if disagg_content:
+                    try:
+                        z = zipfile.ZipFile(io.BytesIO(disagg_content))
+                        txt = z.open(z.namelist()[0]).read().decode("utf-8", errors="ignore")
+                        parsed_dis = parse_disagg_csv(txt, disagg_codes)
+                        for sym, rows in parsed_dis.items():
+                            all_data[sym].extend(rows)
+                    except Exception as e:
+                        print(f"    [Error] Disagg backfill zip {yr}: {e}")
+                dea_content = fetch_url(HISTORICAL_DEA_ZIP.format(year=yr))
+                if dea_content:
+                    try:
+                        z = zipfile.ZipFile(io.BytesIO(dea_content))
+                        txt = z.open(z.namelist()[0]).read().decode("utf-8", errors="ignore")
+                        parsed_dea = parse_dea_csv(txt, dea_codes)
+                        for sym, rows in parsed_dea.items():
+                            all_data[sym].extend(rows)
+                    except Exception as e:
+                        print(f"    [Error] Dea backfill zip {yr}: {e}")
+        except Exception as e:
+            print(f"[Warning] Gap-fill check skipped: {e}")
+
+    # Deduplicate & Compute Exact Date-Based 3-Year Rolling COT Index
+    # (Works accurately for both legacy weekly and new semi-weekly release frequencies)
     results = {}
     for sym in TARGET_ASSETS:
         dedup = {}
@@ -216,9 +270,28 @@ def update_and_calculate_indices(force_refresh_history: bool = False):
             dedup[r["date"]] = r
         sorted_rows = sorted(dedup.values(), key=lambda x: x["date"])
 
+        parsed_dates = []
+        for r in sorted_rows:
+            try:
+                parsed_dates.append(datetime.strptime(r["date"], "%Y-%m-%d").date())
+            except ValueError:
+                parsed_dates.append(None)
+
+        left = 0
         for i in range(len(sorted_rows)):
-            start_idx = max(0, i - 156)
-            window = sorted_rows[start_idx : i + 1]
+            curr_d = parsed_dates[i]
+            if curr_d is not None:
+                try:
+                    cutoff_d = curr_d.replace(year=curr_d.year - 3)
+                except ValueError:
+                    # Leap day (Feb 29 -> Feb 28)
+                    cutoff_d = curr_d.replace(year=curr_d.year - 3, day=28)
+                while left < i and (parsed_dates[left] is None or parsed_dates[left] < cutoff_d):
+                    left += 1
+                window = sorted_rows[left : i + 1]
+            else:
+                start_idx = max(0, i - 156)
+                window = sorted_rows[start_idx : i + 1]
 
             comm_nets = [w["commercials"]["net"] for w in window]
             mm_nets = [w["managed_money"]["net"] for w in window]

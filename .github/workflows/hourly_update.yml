@@ -52,12 +52,10 @@ jobs:
           else
             # Scheduled hourly run:
             # Protect LINE Messaging API monthly quota (200 free messages/mo)
-            # 22 UTC = 07:15 JST (Morning briefing)
+            # 22 UTC = 07:15 JST (Morning briefing - automatically includes latest semi-weekly CFTC COT on Thu & Sat)
             # 12 UTC = 21:15 JST (Evening / NY pit briefing)
-            # 01 UTC Sat = 10:15 JST Sat (Weekly CFTC COT release)
             HOUR_UTC=$(date -u +%H)
-            DOW_UTC=$(date -u +%u)
-            if [ "$HOUR_UTC" = "22" ] || [ "$HOUR_UTC" = "12" ] || ([ "$DOW_UTC" = "6" ] && [ "$HOUR_UTC" = "01" ]); then
+            if [ "$HOUR_UTC" = "22" ] || [ "$HOUR_UTC" = "12" ]; then
               echo "SEND_LINE=true" >> $GITHUB_OUTPUT
             else
               echo "SEND_LINE=false" >> $GITHUB_OUTPUT

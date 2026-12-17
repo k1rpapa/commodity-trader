@@ -689,12 +689,12 @@ def generate_dashboard():
                         <div class="metric-card">
                             <div class="metric-label">商業筋 COT指数</div>
                             <div class="metric-value" style="color: {'#34d399' if c_idx >= 80 else '#fff'};">{c_idx}%</div>
-                            <div class="metric-sub">{c_net:+,} 枚 (週変: {c_chg:+,})</div>
+                            <div class="metric-sub">{c_net:+,} 枚 (前回比: {c_chg:+,})</div>
                         </div>
                         <div class="metric-card">
                             <div class="metric-label">ファンド COT指数</div>
                             <div class="metric-value" style="color: {'#f87171' if m_idx <= 20 else '#fff'};">{m_idx}%</div>
-                            <div class="metric-sub">{m_net:+,} 枚 (週変: {m_chg:+,})</div>
+                            <div class="metric-sub">{m_net:+,} 枚 (前回比: {m_chg:+,})</div>
                         </div>
                         <div class="metric-card">
                             <div class="metric-label">実質防衛床 (Floor)</div>
@@ -763,7 +763,7 @@ def generate_dashboard():
                     </div>
 
                     <div style="margin-top: 12px; background: #171b26; padding: 14px; border-radius: 8px; border-left: 4px solid #38bdf8;">
-                        <div style="font-size: 13px; font-weight: bold; color: #38bdf8;">🕒 COT集計タイムラグ（火曜➔金曜）手口補正</div>
+                        <div style="font-size: 13px; font-weight: bold; color: #38bdf8;">🕒 COT集計タイムラグ（月➔水 / 水➔金・週2回発表）</div>
                         <div style="font-size: 12.5px; color: #cbd5e1; margin-top: 4px; line-height: 1.5;">{cot_lag}</div>
                     </div>
 
@@ -785,15 +785,15 @@ def generate_dashboard():
             <div class="card">
                 <div class="card-header">
                     <div class="card-title">📈 価格推移 ＆ 大口投機筋 vs 商業筋 ネットポジション（過去3年）</div>
-                    <span style="font-size: 12px; color: #8e918f;">CFTC Futures & Options Weekly Data (Disaggregated & Legacy)</span>
+                    <span style="font-size: 12px; color: #8e918f;">CFTC Futures & Options Semi-Weekly Data (Disaggregated & Legacy)</span>
                 </div>
                 <div id="chart-cot-{sym}" style="height: 460px; width: 100%;"></div>
             </div>
 
             <div class="card">
                 <div class="card-header">
-                    <div class="card-title">⚡ 3年 COT Index（0〜100%過熱度オシレーター）＆ ネットポジション週次増減</div>
-                    <span style="font-size: 12px; color: #8e918f;">Larry Williams Style Quant Metric</span>
+                    <div class="card-title">⚡ 3年 COT Index（0〜100%過熱度オシレーター）＆ ネットポジション前回比増減</div>
+                    <span style="font-size: 12px; color: #8e918f;">Larry Williams Style Quant Metric (Date-Based 3Y Rolling)</span>
                 </div>
                 <div id="chart-osc-{sym}" style="height: 360px; width: 100%;"></div>
             </div>
@@ -939,7 +939,7 @@ def generate_dashboard():
                     <div class="guide-box">
                         <div style="font-size: 17px; font-weight: 800; color: #38bdf8;">📊 1. COTレポート ＆ ラリー・ウィリアムズ流「3年COT指数」の計算ロジック</div>
                         <p style="font-size: 14px; color: #cbd5e1; margin-top: 8px; line-height: 1.7;">
-                            米商品先物取引委員会（CFTC）は、毎週金曜日引け後に全先物市場の参加者別建玉（Commitments of Traders）を公開します。<br>
+                            米商品先物取引委員会（CFTC）は、毎週水曜・金曜の週2回（月曜時点➔水曜発表、水曜時点➔金曜発表）に全先物市場の参加者別建玉（Commitments of Traders）を公開します。<br>
                             市場には2大巨頭が存在します：
                         </p>
                         <ul class="bullet-list" style="margin-bottom: 12px;">
@@ -955,7 +955,7 @@ def generate_dashboard():
 
                         <div class="guide-h3">② ラリー・ウィリアムズ流「3年COT Index（0〜100%）」正規化数式</div>
                         <p style="font-size: 13.5px; color: #cbd5e1;">
-                            銘柄ごとに全体の枚数規模が違うため、<strong>「過去3年間（156週）の最大・最小レンジの中で現在どこにいるか」</strong>をパーセンタイル化（オシレーター化）します。
+                            銘柄ごとに全体の枚数規模が違うため、<strong>「過去3年間（日付ベースで厳密に直近3年）の最大・最小レンジの中で現在どこにいるか」</strong>をパーセンタイル化（オシレーター化）します。
                         </p>
                         <div class="formula-card">
                             COT Index (%) = [ (現在のNet - 過去3年間の最小Net) ÷ (過去3年間の最大Net - 過去3年間の最小Net) ] × 100
@@ -1280,7 +1280,7 @@ def generate_dashboard():
             const traceCommChg = {
                 x: cotDates,
                 y: commChg,
-                name: '商業筋 週次増減',
+                name: '商業筋 前回比増減',
                 type: 'bar',
                 marker: { color: commChg.map(v => v >= 0 ? 'rgba(52, 211, 153, 0.4)' : 'rgba(248, 113, 113, 0.4)') },
                 yaxis: 'y2'
@@ -1299,7 +1299,7 @@ def generate_dashboard():
                     color: '#c4c7c5'
                 },
                 yaxis2: {
-                    title: '週次変化 (枚)',
+                    title: '前回比変化 (枚)',
                     overlaying: 'y',
                     side: 'right',
                     color: '#8e918f',
