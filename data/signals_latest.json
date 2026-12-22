@@ -14,7 +14,7 @@
     "action": "BUY_PULLBACK",
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
-    "score": 3.0,
+    "score": 2.5,
     "spot_price": 7370.0,
     "cot_summary": {
       "date": "2026-12-16",
@@ -39,81 +39,79 @@
       "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(7370.0)はPW(7400.0)の下方にあり、7400.0は戻りを叩く上値抵抗として意識。実質防衛床は【Zero-Gamma (7350.9901)】に移行。"
     },
     "technicals": {
-      "close": 7399.5,
-      "ema20": 7246.0759,
-      "ema50": 7381.6055,
-      "atr14": 145.071,
-      "rsi14": 49.3
+      "close": 7362.5,
+      "ema20": 7242.5521,
+      "ema50": 7380.1545,
+      "atr14": 147.75,
+      "rsi14": 47.8
     },
     "larry_forecast": {
       "symbol": "ES",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート4 (p.8)",
       "theme": "4年周期ボトム年。初春調整から6月16日大底、夏以降年末へ90%勝率の巨大上昇波",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "サンタクロースラリー・2027年高値トライ",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い（週初買い優位）",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 1.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート4 (p.8): サンタクロースラリー・2027年高値トライ",
-        "【曜日アノマリー（TDOW）】本日火曜買い（週初買い優位）（上昇バイアス）"
+        "【2026年数理サイクル】チャート4 (p.8): サンタクロースラリー・2027年高値トライ"
       ]
     },
     "signals": [
       "【スマートマネー先回り】商業筋前回比+16,593枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート4 (p.8): サンタクロースラリー・2027年高値トライ",
-      "【曜日アノマリー（TDOW）】本日火曜買い（週初買い優位）（上昇バイアス）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Zero-Gamma (7350.9901)による下値支持が強固）",
       "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(7370.0)はPW(7400.0)の下方にあり、7400.0は戻りを叩く上値抵抗として意識。実質防衛床は【Zero-Gamma (7350.9901)】に移行。",
-      "【トレンドフォロー】中期下落トレンド（EMA20:7246.0759 < EMA50:7381.6055）",
+      "【トレンドフォロー】中期下落トレンド（EMA20:7242.5521 < EMA50:7380.1545）",
       "【モメンタム追随】20日ドンチャン高値（7438.25）ブレイクアウト圏"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 7372.751,
-        "entry_range": "7372.751 付近",
-        "stop_loss": 7321.976,
+        "entry_target": 7373.153,
+        "entry_range": "7373.153 付近",
+        "stop_loss": 7321.44,
         "take_profit": 8000.0,
-        "risk_reward_ratio": 12.35,
-        "risk_distance": 50.775,
-        "reward_distance": 627.249,
-        "strategy_memo": "【Zero-Gamma (7350.9901)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.35 の損小利大を強制執行。"
+        "risk_reward_ratio": 12.12,
+        "risk_distance": 51.713,
+        "reward_distance": 626.847,
+        "strategy_memo": "【Zero-Gamma (7350.9901)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.12 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 7399.5,
-        "entry_range": "7399.5 付近成行",
-        "stop_loss": 7307.469,
+        "entry_target": 7362.5,
+        "entry_range": "7362.5 付近成行",
+        "stop_loss": 7306.665,
         "take_profit": 8000.0,
-        "risk_reward_ratio": 6.52,
-        "risk_distance": 92.031,
-        "reward_distance": 600.5,
+        "risk_reward_ratio": 11.42,
+        "risk_distance": 55.835,
+        "reward_distance": 637.5,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 7372.751,
-      "entry_range": "7372.751 付近",
-      "stop_loss": 7321.976,
+      "entry_target": 7373.153,
+      "entry_range": "7373.153 付近",
+      "stop_loss": 7321.44,
       "take_profit": 8000.0,
-      "risk_reward_ratio": 12.35,
-      "risk_distance": 50.775,
-      "reward_distance": 627.249,
-      "strategy_memo": "【Zero-Gamma (7350.9901)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.35 の損小利大を強制執行。"
+      "risk_reward_ratio": 12.12,
+      "risk_distance": 51.713,
+      "reward_distance": 626.847,
+      "strategy_memo": "【Zero-Gamma (7350.9901)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.12 の損小利大を強制執行。"
     }
   },
   "NQ": {
@@ -131,7 +129,7 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": 1.0,
+    "score": 0.5,
     "spot_price": 26322.7,
     "cot_summary": {
       "date": "2026-12-16",
@@ -151,46 +149,44 @@
       "put_wall": 27000.0,
       "call_wall": 27000.0,
       "put_wall_inverted": true,
-      "effective_floor": 25851.582,
-      "floor_label": "第2防衛床 (25851.582)",
-      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25851.582)】に移行。"
+      "effective_floor": 25823.403,
+      "floor_label": "第2防衛床 (25823.403)",
+      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25823.403)】に移行。"
     },
     "technicals": {
-      "close": 27906.0,
-      "ema20": 27075.5121,
-      "ema50": 27704.4392,
-      "atr14": 765.612,
-      "rsi14": 53.9
+      "close": 27671.75,
+      "ema20": 27053.2026,
+      "ema50": 27695.2529,
+      "atr14": 784.398,
+      "rsi14": 52.0
     },
     "larry_forecast": {
       "symbol": "NQ",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート4 (p.8 米国株連動)",
       "theme": "米株サイクル連動。春季調整から初夏大底、ハイテク主導の年末90%上昇波",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年末高値圏到達",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 1.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート4 (p.8 米国株連動): 年末高値圏到達",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート4 (p.8 米国株連動): 年末高値圏到達"
       ]
     },
     "signals": [
       "【2026年数理サイクル】チャート4 (p.8 米国株連動): 年末高値圏到達",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25851.582)】に移行。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 26322.7 < EMA20:27075.5121 < EMA50:27704.4392 下落トレンド継続）"
+      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25823.403)】に移行。",
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 26322.7 < EMA20:27053.2026 < EMA50:27695.2529 下落トレンド継続）"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -235,25 +231,25 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(3677.95)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 3611.6001,
-      "ema20": 3719.7148,
-      "ema50": 3855.1522,
-      "atr14": 101.779,
-      "rsi14": 44.4
+      "close": 3611.1001,
+      "ema20": 3719.6672,
+      "ema50": 3855.1326,
+      "atr14": 103.293,
+      "rsi14": 44.3
     },
     "larry_forecast": {
       "symbol": "GC",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート84 (p.76)",
       "theme": "4月大底から【+72%青色上昇波】初夏急騰、8月中旬押しを経て年末高値トライ",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年間高値圏到達",
       "cycle_score": 1.5,
-      "tdow_desc": "中立",
+      "tdow_desc": "押し目形成",
       "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
@@ -268,45 +264,45 @@
       "【2026年数理サイクル】チャート84 (p.76): 年間高値圏到達",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (3500.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(3677.95)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 3677.95 < EMA20:3719.7148 < EMA50:3855.1522 下落トレンド継続）"
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 3677.95 < EMA20:3719.6672 < EMA50:3855.1326 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 3515.267,
-        "entry_range": "3515.267 付近",
-        "stop_loss": 3479.644,
+        "entry_target": 3515.494,
+        "entry_range": "3515.494 付近",
+        "stop_loss": 3479.341,
         "take_profit": 3900.0,
-        "risk_reward_ratio": 10.8,
-        "risk_distance": 35.623,
-        "reward_distance": 384.733,
-        "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:10.8 の損小利大を強制執行。"
+        "risk_reward_ratio": 10.64,
+        "risk_distance": 36.153,
+        "reward_distance": 384.506,
+        "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:10.64 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 3611.6,
-        "entry_range": "3611.6 付近成行",
-        "stop_loss": 3469.466,
+        "entry_target": 3611.1,
+        "entry_range": "3611.1 付近成行",
+        "stop_loss": 3469.012,
         "take_profit": 3900.0,
         "risk_reward_ratio": 2.03,
-        "risk_distance": 142.134,
-        "reward_distance": 288.4,
+        "risk_distance": 142.088,
+        "reward_distance": 288.9,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 3515.267,
-      "entry_range": "3515.267 付近",
-      "stop_loss": 3479.644,
+      "entry_target": 3515.494,
+      "entry_range": "3515.494 付近",
+      "stop_loss": 3479.341,
       "take_profit": 3900.0,
-      "risk_reward_ratio": 10.8,
-      "risk_distance": 35.623,
-      "reward_distance": 384.733,
-      "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:10.8 の損小利大を強制執行。"
+      "risk_reward_ratio": 10.64,
+      "risk_distance": 36.153,
+      "reward_distance": 384.506,
+      "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:10.64 の損小利大を強制執行。"
     }
   },
   "SI": {
@@ -349,18 +345,18 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(42.312)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 41.45,
-      "ema20": 43.7678,
-      "ema50": 48.0883,
-      "atr14": 1.583,
-      "rsi14": 40.1
+      "close": 41.46,
+      "ema20": 43.7687,
+      "ema50": 48.0887,
+      "atr14": 1.612,
+      "rsi14": 40.2
     },
     "larry_forecast": {
       "symbol": "SI",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート87 (p.78)",
       "theme": "10月中旬に年中最深の最終ボトム形成、年末年始へ向け【+59%青色上昇波】へ垂直発進",
       "cycle_phase": "YEAR_END_PEAK",
@@ -382,45 +378,45 @@
       "【2026年数理サイクル】チャート87 (p.78): 年末ターゲット（65ドル超）到達ゾーン",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
       "【GEX防衛構造】Put Wall支持中: 現在値(42.312)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 42.312 < EMA20:43.7678 < EMA50:48.0883 下落トレンド継続）"
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 42.312 < EMA20:43.7687 < EMA50:48.0887 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 40.237,
-        "entry_range": "40.237 付近",
-        "stop_loss": 39.683,
-        "take_profit": 44.194,
-        "risk_reward_ratio": 7.14,
-        "risk_distance": 0.554,
-        "reward_distance": 3.957,
-        "strategy_memo": "【Put Wall (40.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.14 の損小利大を強制執行。"
+        "entry_target": 40.242,
+        "entry_range": "40.242 付近",
+        "stop_loss": 39.678,
+        "take_profit": 44.272,
+        "risk_reward_ratio": 7.15,
+        "risk_distance": 0.564,
+        "reward_distance": 4.03,
+        "strategy_memo": "【Put Wall (40.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.15 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 41.45,
-        "entry_range": "41.45 付近成行",
-        "stop_loss": 39.525,
-        "take_profit": 45.3,
+        "entry_target": 41.46,
+        "entry_range": "41.46 付近成行",
+        "stop_loss": 39.516,
+        "take_profit": 45.348,
         "risk_reward_ratio": 2.0,
-        "risk_distance": 1.925,
-        "reward_distance": 3.85,
+        "risk_distance": 1.944,
+        "reward_distance": 3.888,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 40.237,
-      "entry_range": "40.237 付近",
-      "stop_loss": 39.683,
-      "take_profit": 44.194,
-      "risk_reward_ratio": 7.14,
-      "risk_distance": 0.554,
-      "reward_distance": 3.957,
-      "strategy_memo": "【Put Wall (40.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.14 の損小利大を強制執行。"
+      "entry_target": 40.242,
+      "entry_range": "40.242 付近",
+      "stop_loss": 39.678,
+      "take_profit": 44.272,
+      "risk_reward_ratio": 7.15,
+      "risk_distance": 0.564,
+      "reward_distance": 4.03,
+      "strategy_memo": "【Put Wall (40.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.15 の損小利大を強制執行。"
     }
   },
   "PL": {
@@ -438,7 +434,7 @@
     "action": "STRONG_BUY_SETUP",
     "action_label": "🔥 高確度ロング・スクイーズ警戒",
     "badge_color": "#00e676",
-    "score": 5.5,
+    "score": 5.0,
     "spot_price": 1287.7,
     "cot_summary": {
       "date": "2026-12-16",
@@ -458,86 +454,84 @@
       "put_wall": 1300.0,
       "call_wall": 1300.0,
       "put_wall_inverted": true,
-      "effective_floor": 1262.018,
-      "floor_label": "第2防衛床 (1262.018)",
-      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(1287.7)はPW(1300.0)の下方にあり、1300.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (1262.018)】に移行。"
+      "effective_floor": 1261.418,
+      "floor_label": "第2防衛床 (1261.418)",
+      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(1287.7)はPW(1300.0)の下方にあり、1300.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (1261.418)】に移行。"
     },
     "technicals": {
-      "close": 1309.9,
-      "ema20": 1329.0132,
-      "ema50": 1422.3643,
-      "atr14": 25.321,
-      "rsi14": 48.1
+      "close": 1311.1,
+      "ema20": 1329.1275,
+      "ema50": 1422.4113,
+      "atr14": 25.721,
+      "rsi14": 48.3
     },
     "larry_forecast": {
       "symbol": "PL",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート86 (p.77)",
       "theme": "2月大底から春に【+54%青色上昇波】急騰、夏押し目から年末高へ",
       "cycle_phase": "RALLY",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年末年始の上昇トレンド",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 1.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート86 (p.77): 年末年始の上昇トレンド",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート86 (p.77): 年末年始の上昇トレンド"
       ]
     },
     "signals": [
       "【COT極限】商業筋COT指数 97.8%(極限買い) ＆ ファンド指数 21.5%(歴史的ショート積層)",
       "【スマートマネー先回り】商業筋前回比+761枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート86 (p.77): 年末年始の上昇トレンド",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(1287.7)はPW(1300.0)の下方にあり、1300.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (1262.018)】に移行。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 1287.7 < EMA20:1329.0132 < EMA50:1422.3643 下落トレンド継続）"
+      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(1287.7)はPW(1300.0)の下方にあり、1300.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (1261.418)】に移行。",
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 1287.7 < EMA20:1329.1275 < EMA50:1422.4113 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 1265.816,
-        "entry_range": "1265.816 付近",
-        "stop_loss": 1256.954,
+        "entry_target": 1265.276,
+        "entry_range": "1265.276 付近",
+        "stop_loss": 1256.274,
         "take_profit": 1300.0,
         "risk_reward_ratio": 3.86,
-        "risk_distance": 8.862,
-        "reward_distance": 34.184,
-        "strategy_memo": "【第2防衛床 (1262.018)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
+        "risk_distance": 9.002,
+        "reward_distance": 34.724,
+        "strategy_memo": "【第2防衛床 (1261.418)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 1309.9,
-        "entry_range": "1309.9 付近成行",
-        "stop_loss": 1254.422,
-        "take_profit": 1420.856,
+        "entry_target": 1311.1,
+        "entry_range": "1311.1 付近成行",
+        "stop_loss": 1253.702,
+        "take_profit": 1425.896,
         "risk_reward_ratio": 2.0,
-        "risk_distance": 55.478,
-        "reward_distance": 110.956,
+        "risk_distance": 57.398,
+        "reward_distance": 114.796,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 1265.816,
-      "entry_range": "1265.816 付近",
-      "stop_loss": 1256.954,
+      "entry_target": 1265.276,
+      "entry_range": "1265.276 付近",
+      "stop_loss": 1256.274,
       "take_profit": 1300.0,
       "risk_reward_ratio": 3.86,
-      "risk_distance": 8.862,
-      "reward_distance": 34.184,
-      "strategy_memo": "【第2防衛床 (1262.018)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
+      "risk_distance": 9.002,
+      "reward_distance": 34.724,
+      "strategy_memo": "【第2防衛床 (1261.418)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
     }
   },
   "CL": {
@@ -555,7 +549,7 @@
     "action": "BUY_PULLBACK",
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
-    "score": 4.0,
+    "score": 3.5,
     "spot_price": 77.33,
     "cot_summary": {
       "date": "2026-12-16",
@@ -580,80 +574,78 @@
       "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(77.33)はPW(80.0)の下方にあり、80.0は戻りを叩く上値抵抗として意識。実質防衛床は【Zero-Gamma (77.2626)】に移行。"
     },
     "technicals": {
-      "close": 82.42,
-      "ema20": 82.1437,
-      "ema50": 85.7855,
-      "atr14": 2.693,
-      "rsi14": 38.5
+      "close": 84.56,
+      "ema20": 82.3475,
+      "ema50": 85.8694,
+      "atr14": 2.869,
+      "rsi14": 44.5
     },
     "larry_forecast": {
       "symbol": "CL",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート97 (p.85)",
       "theme": "5月大底から初秋へ【+72%青色上昇波】。10年周期安値サイクル通過後の本格上昇",
       "cycle_phase": "REBOUND",
       "cycle_direction": "UP",
       "cycle_bias_desc": "冬期暖房油需要への転換自律反発",
       "cycle_score": 1.0,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "EIA在庫発表日（ボラティリティ警戒）",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 1.5,
+      "total_larry_score": 1.0,
       "larry_signals": [
-        "【2026年数理サイクル】チャート97 (p.85): 冬期暖房油需要への転換自律反発",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート97 (p.85): 冬期暖房油需要への転換自律反発"
       ]
     },
     "signals": [
       "【COT極限】商業筋COT指数 100.0%(極限買い) ＆ ファンド指数 12.8%(歴史的ショート積層)",
       "【2026年数理サイクル】チャート97 (p.85): 冬期暖房油需要への転換自律反発",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Zero-Gamma (77.2626)による下値支持が強固）",
       "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(77.33)はPW(80.0)の下方にあり、80.0は戻りを叩く上値抵抗として意識。実質防衛床は【Zero-Gamma (77.2626)】に移行。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 77.33 < EMA20:82.1437 < EMA50:85.7855 下落トレンド継続）"
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 77.33 < EMA20:82.3475 < EMA50:85.8694 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 77.667,
-        "entry_range": "77.667 付近",
-        "stop_loss": 76.724,
+        "entry_target": 77.693,
+        "entry_range": "77.693 付近",
+        "stop_loss": 76.689,
         "take_profit": 80.0,
-        "risk_reward_ratio": 2.47,
-        "risk_distance": 0.943,
-        "reward_distance": 2.333,
-        "strategy_memo": "【Zero-Gamma (77.2626)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.47 の損小利大を強制執行。"
+        "risk_reward_ratio": 2.3,
+        "risk_distance": 1.004,
+        "reward_distance": 2.307,
+        "strategy_memo": "【Zero-Gamma (77.2626)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.3 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 82.42,
-        "entry_range": "82.42 付近成行",
-        "stop_loss": 76.455,
-        "take_profit": 94.35,
+        "entry_target": 84.56,
+        "entry_range": "84.56 付近成行",
+        "stop_loss": 76.402,
+        "take_profit": 100.876,
         "risk_reward_ratio": 2.0,
-        "risk_distance": 5.965,
-        "reward_distance": 11.93,
+        "risk_distance": 8.158,
+        "reward_distance": 16.316,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 77.667,
-      "entry_range": "77.667 付近",
-      "stop_loss": 76.724,
+      "entry_target": 77.693,
+      "entry_range": "77.693 付近",
+      "stop_loss": 76.689,
       "take_profit": 80.0,
-      "risk_reward_ratio": 2.47,
-      "risk_distance": 0.943,
-      "reward_distance": 2.333,
-      "strategy_memo": "【Zero-Gamma (77.2626)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.47 の損小利大を強制執行。"
+      "risk_reward_ratio": 2.3,
+      "risk_distance": 1.004,
+      "reward_distance": 2.307,
+      "strategy_memo": "【Zero-Gamma (77.2626)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.3 の損小利大を強制執行。"
     }
   },
   "NG": {
@@ -696,18 +688,18 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(3.146)はPut Wall(2.7)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 3.612,
-      "ema20": 3.5956,
-      "ema50": 3.3807,
+      "close": 3.569,
+      "ema20": 3.5915,
+      "ema50": 3.379,
       "atr14": 0.207,
-      "rsi14": 52.0
+      "rsi14": 50.6
     },
     "larry_forecast": {
       "symbol": "NG",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート99 (p.86)",
       "theme": "春の+63%上昇波と、10月大底からの冬期【+72%緑色踏み上げ波】",
       "cycle_phase": "WINTER_PEAK",
@@ -729,7 +721,7 @@
       "【2026年数理サイクル】チャート99 (p.86): 厳冬期ターゲット到達・高値利確",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
       "【GEX防衛構造】Put Wall支持中: 現在値(3.146)はPut Wall(2.7)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】中期上昇トレンド維持（EMA20:3.5956 > EMA50:3.3807）",
+      "【トレンドフォロー】中期上昇トレンド維持（EMA20:3.5915 > EMA50:3.379）",
       "【モメンタム追随】20日ドンチャン安値（3.158）ブレイクダウン圏"
     ],
     "trade_plans": {
@@ -748,10 +740,10 @@
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 3.612,
-        "entry_range": "3.612 付近成行",
-        "stop_loss": 3.197,
-        "take_profit": 4.442,
+        "entry_target": 3.569,
+        "entry_range": "3.569 付近成行",
+        "stop_loss": 3.154,
+        "take_profit": 4.399,
         "risk_reward_ratio": 2.0,
         "risk_distance": 0.415,
         "reward_distance": 0.83,
@@ -811,18 +803,18 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(5.4505)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 5.4535,
-      "ema20": 5.5012,
-      "ema50": 5.8178,
+      "close": 5.4575,
+      "ema20": 5.5016,
+      "ema50": 5.818,
       "atr14": 0.108,
-      "rsi14": 42.9
+      "rsi14": 43.1
     },
     "larry_forecast": {
       "symbol": "HG",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート82 (p.75)",
       "theme": "6月大底から初夏反発、10月押し目から年末へ【+69%青色上昇波】",
       "cycle_phase": "YEAR_END_PEAK",
@@ -843,7 +835,7 @@
       "【2026年数理サイクル】チャート82 (p.75): 年間高値トライ",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
       "【GEX防衛構造】Put Wall支持中: 現在値(5.4505)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 5.4505 < EMA20:5.5012 < EMA50:5.8178 下落トレンド継続）"
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 5.4505 < EMA20:5.5016 < EMA50:5.818 下落トレンド継続）"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -860,10 +852,10 @@
       "next_contract": "1月限",
       "spread_dynamics": "全米収穫進行（期近売り圧力）と南米（ブラジル）作付け天候相場。"
     },
-    "action": "BUY_PULLBACK",
-    "action_label": "🟢 押し目買い検討ゾーン",
-    "badge_color": "#44c265",
-    "score": 2.5,
+    "action": "NEUTRAL",
+    "action_label": "様子見 / 監視継続",
+    "badge_color": "#8e918f",
+    "score": 2.0,
     "spot_price": 1230.0,
     "cot_summary": {
       "date": "2026-12-16",
@@ -888,82 +880,44 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(1230.0)はPut Wall(1200.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 1293.0,
-      "ema20": 1260.7802,
-      "ema50": 1252.089,
-      "atr14": 16.929,
-      "rsi14": 57.9
+      "close": 1265.5,
+      "ema20": 1258.1611,
+      "ema50": 1251.0105,
+      "atr14": 18.643,
+      "rsi14": 47.4
     },
     "larry_forecast": {
       "symbol": "ZS",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート106 (p.93)",
       "theme": "7月大底から全米天候相場【+65%青色上昇波】で10月ピークへ、秋は収穫圧力で下落",
       "cycle_phase": "BOTTOMING",
       "cycle_direction": "BOTTOM",
       "cycle_bias_desc": "収穫完了による自律反発準備",
       "cycle_score": 0.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 1.0,
+      "total_larry_score": 0.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート106 (p.93): 収穫完了による自律反発準備",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート106 (p.93): 収穫完了による自律反発準備"
       ]
     },
     "signals": [
       "【スマートマネー先回り】商業筋前回比+16,701枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート106 (p.93): 収穫完了による自律反発準備",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (1200.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(1230.0)はPut Wall(1200.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】中期上昇トレンド維持（EMA20:1260.7802 > EMA50:1252.089）",
+      "【トレンドフォロー】中期上昇トレンド維持（EMA20:1258.1611 > EMA50:1251.0105）",
       "【モメンタム追随】20日ドンチャン安値（1220.5）ブレイクダウン圏"
     ],
-    "trade_plans": {
-      "recommended_limit_plan": {
-        "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
-        "direction": "買い (LONG)",
-        "entry_target": 1202.539,
-        "entry_range": "1202.539 付近",
-        "stop_loss": 1196.614,
-        "take_profit": 1250.0,
-        "risk_reward_ratio": 8.01,
-        "risk_distance": 5.925,
-        "reward_distance": 47.461,
-        "strategy_memo": "【Put Wall (1200.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:8.01 の損小利大を強制執行。"
-      },
-      "market_plan": {
-        "name": "⚡ 成行・即時追随プラン",
-        "direction": "買い (LONG)",
-        "entry_target": 1293.0,
-        "entry_range": "1293.0 付近成行",
-        "stop_loss": 1259.143,
-        "take_profit": 1360.714,
-        "risk_reward_ratio": 2.0,
-        "risk_distance": 33.857,
-        "reward_distance": 67.714,
-        "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
-      }
-    },
-    "trade_plan": {
-      "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
-      "direction": "買い (LONG)",
-      "entry_target": 1202.539,
-      "entry_range": "1202.539 付近",
-      "stop_loss": 1196.614,
-      "take_profit": 1250.0,
-      "risk_reward_ratio": 8.01,
-      "risk_distance": 5.925,
-      "reward_distance": 47.461,
-      "strategy_memo": "【Put Wall (1200.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:8.01 の損小利大を強制執行。"
-    }
+    "trade_plans": {},
+    "trade_plan": null
   },
   "ZC": {
     "symbol": "ZC",
@@ -977,10 +931,10 @@
       "next_contract": "3月限",
       "spread_dynamics": "新穀収穫加速に伴う現物売り圧力。200日線岩盤での底固め。"
     },
-    "action": "BUY_PULLBACK",
-    "action_label": "🟢 押し目買い検討ゾーン",
-    "badge_color": "#44c265",
-    "score": 2.5,
+    "action": "NEUTRAL",
+    "action_label": "様子見 / 監視継続",
+    "badge_color": "#8e918f",
+    "score": 2.0,
     "spot_price": 440.0,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1005,81 +959,43 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(440.0)はPut Wall(440.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 447.0,
-      "ema20": 441.6533,
-      "ema50": 450.474,
-      "atr14": 7.964,
-      "rsi14": 48.5
+      "close": 440.75,
+      "ema20": 441.0581,
+      "ema50": 450.2289,
+      "atr14": 8.357,
+      "rsi14": 44.4
     },
     "larry_forecast": {
       "symbol": "ZC",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート104 (p.92)",
       "theme": "6月大底から年末へ【+74%青色巨大上昇波】。秋の小幅押しを経て12月年間最高値へ",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "【12月年間最高値】+74%達成ターゲット圏",
       "cycle_score": 2.0,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.5,
+      "total_larry_score": 2.0,
       "larry_signals": [
-        "【2026年数理サイクル】チャート104 (p.92): 【12月年間最高値】+74%達成ターゲット圏",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート104 (p.92): 【12月年間最高値】+74%達成ターゲット圏"
       ]
     },
     "signals": [
       "【スマートマネー先回り】商業筋前回比+29,143枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート104 (p.92): 【12月年間最高値】+74%達成ターゲット圏",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
       "【GEX防衛構造】Put Wall支持中: 現在値(440.0)はPut Wall(440.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 440.0 < EMA20:441.6533 < EMA50:450.474 下落トレンド継続）"
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 440.0 < EMA20:441.0581 < EMA50:450.2289 下落トレンド継続）"
     ],
-    "trade_plans": {
-      "recommended_limit_plan": {
-        "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
-        "direction": "買い (LONG)",
-        "entry_target": 436.018,
-        "entry_range": "436.018 付近",
-        "stop_loss": 425.664,
-        "take_profit": 460.0,
-        "risk_reward_ratio": 2.32,
-        "risk_distance": 10.354,
-        "reward_distance": 23.982,
-        "strategy_memo": "【Put Wall (440.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.32 の損小利大を強制執行。"
-      },
-      "market_plan": {
-        "name": "⚡ 成行・即時追随プラン",
-        "direction": "買い (LONG)",
-        "entry_target": 447.0,
-        "entry_range": "447.0 付近成行",
-        "stop_loss": 437.611,
-        "take_profit": 460.0,
-        "risk_reward_ratio": 1.38,
-        "risk_distance": 9.389,
-        "reward_distance": 13.0,
-        "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
-      }
-    },
-    "trade_plan": {
-      "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
-      "direction": "買い (LONG)",
-      "entry_target": 436.018,
-      "entry_range": "436.018 付近",
-      "stop_loss": 425.664,
-      "take_profit": 460.0,
-      "risk_reward_ratio": 2.32,
-      "risk_distance": 10.354,
-      "reward_distance": 23.982,
-      "strategy_memo": "【Put Wall (440.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.32 の損小利大を強制執行。"
-    }
+    "trade_plans": {},
+    "trade_plan": null
   },
   "ZW": {
     "symbol": "ZW",
@@ -1096,7 +1012,7 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": 2.0,
+    "score": 1.5,
     "spot_price": 560.0,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1116,47 +1032,45 @@
       "put_wall": 600.0,
       "call_wall": 600.0,
       "put_wall_inverted": true,
-      "effective_floor": 584.732,
-      "floor_label": "第2防衛床 (584.732)",
-      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(560.0)はPW(600.0)の下方にあり、600.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (584.732)】に移行。"
+      "effective_floor": 583.741,
+      "floor_label": "第2防衛床 (583.741)",
+      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(560.0)はPW(600.0)の下方にあり、600.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (583.741)】に移行。"
     },
     "technicals": {
-      "close": 557.25,
-      "ema20": 558.1656,
-      "ema50": 586.8685,
-      "atr14": 10.179,
-      "rsi14": 46.6
+      "close": 547.25,
+      "ema20": 557.2132,
+      "ema50": 586.4764,
+      "atr14": 10.839,
+      "rsi14": 42.5
     },
     "larry_forecast": {
       "symbol": "ZW",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート109 (p.94)",
       "theme": "8月下旬〜9月大底から10月へ【+84%青色垂直急騰波】",
       "cycle_phase": "REBOUND",
       "cycle_direction": "UP",
       "cycle_bias_desc": "越冬前の自律反発",
       "cycle_score": 1.0,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 1.5,
+      "total_larry_score": 1.0,
       "larry_signals": [
-        "【2026年数理サイクル】チャート109 (p.94): 越冬前の自律反発",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート109 (p.94): 越冬前の自律反発"
       ]
     },
     "signals": [
       "【スマートマネー先回り】商業筋前回比+3,133枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート109 (p.94): 越冬前の自律反発",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(560.0)はPW(600.0)の下方にあり、600.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (584.732)】に移行。",
-      "【トレンドフォロー】中期下落トレンド（EMA20:558.1656 < EMA50:586.8685）"
+      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(560.0)はPW(600.0)の下方にあり、600.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (583.741)】に移行。",
+      "【トレンドフォロー】中期下落トレンド（EMA20:557.2132 < EMA50:586.4764）"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -1176,7 +1090,7 @@
     "action": "BUY_PULLBACK",
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
-    "score": 3.0,
+    "score": 2.5,
     "spot_price": 20.24,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1201,81 +1115,79 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(20.24)はPut Wall(17.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 17.51,
-      "ema20": 17.8086,
-      "ema50": 18.1075,
-      "atr14": 0.451,
-      "rsi14": 35.9
+      "close": 17.42,
+      "ema20": 17.8,
+      "ema50": 18.1039,
+      "atr14": 0.462,
+      "rsi14": 34.5
     },
     "larry_forecast": {
       "symbol": "SB",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート94 (p.82)",
       "theme": "3月大底から6月へ【+60%青色上昇波】、8月押し目から年末高へ",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年末高値トライ",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 1.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート94 (p.82): 年末高値トライ",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート94 (p.82): 年末高値トライ"
       ]
     },
     "signals": [
       "【スマートマネー先回り】商業筋前回比+10,230枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート94 (p.82): 年末高値トライ",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (17.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(20.24)はPut Wall(17.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】中期下落トレンド（EMA20:17.8086 < EMA50:18.1075）",
+      "【トレンドフォロー】中期下落トレンド（EMA20:17.8 < EMA50:18.1039）",
       "【モメンタム追随】20日ドンチャン高値（19.1）ブレイクアウト圏"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 20.015,
-        "entry_range": "20.015 付近",
-        "stop_loss": 19.429,
+        "entry_target": 20.009,
+        "entry_range": "20.009 付近",
+        "stop_loss": 19.408,
         "take_profit": 21.0,
-        "risk_reward_ratio": 1.68,
-        "risk_distance": 0.586,
-        "reward_distance": 0.985,
-        "strategy_memo": "【Put Wall (17.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:1.68 の損小利大を強制執行。"
+        "risk_reward_ratio": 1.65,
+        "risk_distance": 0.601,
+        "reward_distance": 0.991,
+        "strategy_memo": "【Put Wall (17.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:1.65 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 17.51,
-        "entry_range": "17.51 付近成行",
-        "stop_loss": 16.865,
+        "entry_target": 17.42,
+        "entry_range": "17.42 付近成行",
+        "stop_loss": 16.861,
         "take_profit": 21.0,
-        "risk_reward_ratio": 5.41,
-        "risk_distance": 0.645,
-        "reward_distance": 3.49,
+        "risk_reward_ratio": 6.4,
+        "risk_distance": 0.559,
+        "reward_distance": 3.58,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 20.015,
-      "entry_range": "20.015 付近",
-      "stop_loss": 19.429,
+      "entry_target": 20.009,
+      "entry_range": "20.009 付近",
+      "stop_loss": 19.408,
       "take_profit": 21.0,
-      "risk_reward_ratio": 1.68,
-      "risk_distance": 0.586,
-      "reward_distance": 0.985,
-      "strategy_memo": "【Put Wall (17.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:1.68 の損小利大を強制執行。"
+      "risk_reward_ratio": 1.65,
+      "risk_distance": 0.601,
+      "reward_distance": 0.991,
+      "strategy_memo": "【Put Wall (17.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:1.65 の損小利大を強制執行。"
     }
   },
   "CT": {
@@ -1293,7 +1205,7 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": 0.19999999999999996,
+    "score": -1.0,
     "spot_price": 89.6,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1318,44 +1230,40 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(89.6)はPut Wall(85.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 89.54,
-      "ema20": 87.5025,
-      "ema50": 83.9488,
-      "atr14": 1.857,
-      "rsi14": 61.6
+      "close": 89.89,
+      "ema20": 87.5358,
+      "ema50": 83.9625,
+      "atr14": 1.888,
+      "rsi14": 62.6
     },
     "larry_forecast": {
       "symbol": "CT",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート91 (p.81)",
       "theme": "4月下旬〜5月大底から初秋へ【+73%青色上昇波】",
       "cycle_phase": "REBOUND",
       "cycle_direction": "UP",
       "cycle_bias_desc": "収穫完了後の下げ止まり反発",
       "cycle_score": 0.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
-      "tdom_alert": "🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）",
-      "tdom_bonus": 0.7,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
+      "tdom_alert": "",
+      "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 1.7,
+      "total_larry_score": 0.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート91 (p.81): 収穫完了後の下げ止まり反発",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
-        "【日柄アノマリー（TDOM）】🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）"
+        "【2026年数理サイクル】チャート91 (p.81): 収穫完了後の下げ止まり反発"
       ]
     },
     "signals": [
       "【COT過熱売り】商業筋COT指数 18.8% ＆ ファンドロング過多 92.4%",
       "【2026年数理サイクル】チャート91 (p.81): 収穫完了後の下げ止まり反発",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
-      "【日柄アノマリー（TDOM）】🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (85.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(89.6)はPut Wall(85.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】強気パーフェクトオーダー（現在値 89.6 > EMA20:87.5025 > EMA50:83.9488 上昇トレンド継続）"
+      "【トレンドフォロー】強気パーフェクトオーダー（現在値 89.6 > EMA20:87.5358 > EMA50:83.9625 上昇トレンド継続）"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -1400,18 +1308,18 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(5271.0)はPut Wall(4500.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 5822.0,
-      "ema20": 5822.0,
-      "ema50": 5822.0,
-      "atr14": 116.44,
+      "close": 5768.0,
+      "ema20": 5768.0,
+      "ema50": 5768.0,
+      "atr14": 115.36,
       "rsi14": null
     },
     "larry_forecast": {
       "symbol": "CC",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート89 (p.80)",
       "theme": "3月大底から初夏へ【+90%青色巨大上昇波】（4600から7300へ大暴騰）",
       "cycle_phase": "RANGE",
@@ -1439,39 +1347,39 @@
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 5212.78,
-        "entry_range": "5212.78 付近",
-        "stop_loss": 5061.408,
+        "entry_target": 5213.32,
+        "entry_range": "5213.32 付近",
+        "stop_loss": 5063.352,
         "take_profit": 6000.0,
-        "risk_reward_ratio": 5.2,
-        "risk_distance": 151.372,
-        "reward_distance": 787.22,
-        "strategy_memo": "【Put Wall (4500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:5.2 の損小利大を強制執行。"
+        "risk_reward_ratio": 5.25,
+        "risk_distance": 149.968,
+        "reward_distance": 786.68,
+        "strategy_memo": "【Put Wall (4500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:5.25 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 5822.0,
-        "entry_range": "5822.0 付近成行",
-        "stop_loss": 5589.12,
+        "entry_target": 5768.0,
+        "entry_range": "5768.0 付近成行",
+        "stop_loss": 5537.28,
         "take_profit": 6000.0,
-        "risk_reward_ratio": 0.76,
-        "risk_distance": 232.88,
-        "reward_distance": 178.0,
+        "risk_reward_ratio": 1.01,
+        "risk_distance": 230.72,
+        "reward_distance": 232.0,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 5212.78,
-      "entry_range": "5212.78 付近",
-      "stop_loss": 5061.408,
+      "entry_target": 5213.32,
+      "entry_range": "5213.32 付近",
+      "stop_loss": 5063.352,
       "take_profit": 6000.0,
-      "risk_reward_ratio": 5.2,
-      "risk_distance": 151.372,
-      "reward_distance": 787.22,
-      "strategy_memo": "【Put Wall (4500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:5.2 の損小利大を強制執行。"
+      "risk_reward_ratio": 5.25,
+      "risk_distance": 149.968,
+      "reward_distance": 786.68,
+      "strategy_memo": "【Put Wall (4500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:5.25 の損小利大を強制執行。"
     }
   },
   "KC": {
@@ -1486,10 +1394,10 @@
       "next_contract": "3月限",
       "spread_dynamics": "ブラジルの開花期降雨量と認証在庫の低水準維持。"
     },
-    "action": "BUY_PULLBACK",
-    "action_label": "🟢 押し目買い検討ゾーン",
-    "badge_color": "#44c265",
-    "score": 4.5,
+    "action": "STRONG_BUY_SETUP",
+    "action_label": "🔥 高確度ロング・スクイーズ警戒",
+    "badge_color": "#00e676",
+    "score": 6.2,
     "spot_price": 286.32,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1514,82 +1422,81 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(286.32)はPut Wall(260.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 286.35,
-      "ema20": 280.9074,
-      "ema50": 284.8973,
-      "atr14": 3.582,
-      "rsi14": 70.5
+      "close": 282.9,
+      "ema20": 281.0971,
+      "ema50": 284.819,
+      "atr14": 4.05,
+      "rsi14": 63.4
     },
     "larry_forecast": {
       "symbol": "KC",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート90 (p.80)",
       "theme": "8月下旬〜9月大底から年末へ【+68%青色上昇波】（370から430超へ）",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "【12月高値】+68%達成（430セント超）",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
-      "tdom_alert": "",
-      "tdom_bonus": 0.0,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
+      "tdom_alert": "🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）",
+      "tdom_bonus": 0.7,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 2.2,
       "larry_signals": [
         "【2026年数理サイクル】チャート90 (p.80): 【12月高値】+68%達成（430セント超）",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【日柄アノマリー（TDOM）】🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）"
       ]
     },
     "signals": [
       "【COT極限】商業筋COT指数 98.6%(極限買い) ＆ ファンド指数 0.0%(歴史的ショート積層)",
       "【スマートマネー先回り】商業筋前回比+1,241枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート90 (p.80): 【12月高値】+68%達成（430セント超）",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
+      "【日柄アノマリー（TDOM）】🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (260.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(286.32)はPut Wall(260.0)の上にあり、強固な機関買い支え床として機能。",
-      "【テクニカル】日足RSI(14)が 70.5 と買われすぎ域に到達",
-      "【トレンドフォロー】中期下落トレンド（EMA20:280.9074 < EMA50:284.8973）"
+      "【トレンドフォロー】中期下落トレンド（EMA20:281.0971 < EMA50:284.819）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 284.529,
-        "entry_range": "284.529 付近",
-        "stop_loss": 279.872,
+        "entry_target": 284.295,
+        "entry_range": "284.295 付近",
+        "stop_loss": 279.03,
         "take_profit": 300.0,
-        "risk_reward_ratio": 3.32,
-        "risk_distance": 4.657,
-        "reward_distance": 15.471,
-        "strategy_memo": "【Put Wall (260.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.32 の損小利大を強制執行。"
+        "risk_reward_ratio": 2.98,
+        "risk_distance": 5.265,
+        "reward_distance": 15.705,
+        "strategy_memo": "【Put Wall (260.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.98 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 286.35,
-        "entry_range": "286.35 付近成行",
-        "stop_loss": 279.186,
+        "entry_target": 282.9,
+        "entry_range": "282.9 付近成行",
+        "stop_loss": 274.8,
         "take_profit": 300.0,
-        "risk_reward_ratio": 1.91,
-        "risk_distance": 7.164,
-        "reward_distance": 13.65,
+        "risk_reward_ratio": 2.11,
+        "risk_distance": 8.1,
+        "reward_distance": 17.1,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 284.529,
-      "entry_range": "284.529 付近",
-      "stop_loss": 279.872,
+      "entry_target": 284.295,
+      "entry_range": "284.295 付近",
+      "stop_loss": 279.03,
       "take_profit": 300.0,
-      "risk_reward_ratio": 3.32,
-      "risk_distance": 4.657,
-      "reward_distance": 15.471,
-      "strategy_memo": "【Put Wall (260.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.32 の損小利大を強制執行。"
+      "risk_reward_ratio": 2.98,
+      "risk_distance": 5.265,
+      "reward_distance": 15.705,
+      "strategy_memo": "【Put Wall (260.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.98 の損小利大を強制執行。"
     }
   },
   "HE": {
@@ -1604,10 +1511,10 @@
       "next_contract": "2月限",
       "spread_dynamics": "秋の出荷ピークから年末ハム・春先需要回復へのスプレッド拡大アノマリー。"
     },
-    "action": "STRONG_BUY_SETUP",
-    "action_label": "🔥 高確度ロング・スクイーズ警戒",
-    "badge_color": "#00e676",
-    "score": 5.0,
+    "action": "BUY_PULLBACK",
+    "action_label": "🟢 押し目買い検討ゾーン",
+    "badge_color": "#44c265",
+    "score": 3.0,
     "spot_price": 59.5,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1627,85 +1534,84 @@
       "put_wall": 60.0,
       "call_wall": 60.0,
       "put_wall_inverted": true,
-      "effective_floor": 57.841,
-      "floor_label": "第2防衛床 (57.841)",
-      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(59.5)はPW(60.0)の下方にあり、60.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (57.841)】に移行。"
+      "effective_floor": 57.975,
+      "floor_label": "第2防衛床 (57.975)",
+      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(59.5)はPW(60.0)の下方にあり、60.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (57.975)】に移行。"
     },
     "technicals": {
-      "close": 59.5,
-      "ema20": 56.2411,
-      "ema50": 60.0404,
-      "atr14": 1.439,
-      "rsi14": 67.2
+      "close": 58.75,
+      "ema20": 56.4801,
+      "ema50": 59.9897,
+      "atr14": 1.35,
+      "rsi14": 74.8
     },
     "larry_forecast": {
       "symbol": "HE",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート103 (p.90)",
       "theme": "春の+72%急騰波、および10月下旬年中最深大底からの年末ハム実需・春先需要急反発",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年末ハム需要ピーク・反発完了",
       "cycle_score": 1.5,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 2.0,
+      "total_larry_score": 1.5,
       "larry_signals": [
-        "【2026年数理サイクル】チャート103 (p.90): 年末ハム需要ピーク・反発完了",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート103 (p.90): 年末ハム需要ピーク・反発完了"
       ]
     },
     "signals": [
       "【COT極限】商業筋COT指数 88.0%(極限買い) ＆ ファンド指数 4.2%(歴史的ショート積層)",
       "【2026年数理サイクル】チャート103 (p.90): 年末ハム需要ピーク・反発完了",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(59.5)はPW(60.0)の下方にあり、60.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (57.841)】に移行。",
-      "【トレンドフォロー】中期下落トレンド（EMA20:56.2411 < EMA50:60.0404）"
+      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(59.5)はPW(60.0)の下方にあり、60.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (57.975)】に移行。",
+      "【テクニカル】日足RSI(14)が 74.8 と買われすぎ域に到達",
+      "【トレンドフォロー】中期下落トレンド（EMA20:56.4801 < EMA50:59.9897）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 58.057,
-        "entry_range": "58.057 付近",
-        "stop_loss": 57.553,
+        "entry_target": 58.178,
+        "entry_range": "58.178 付近",
+        "stop_loss": 57.705,
         "take_profit": 60.0,
-        "risk_reward_ratio": 3.86,
-        "risk_distance": 0.504,
-        "reward_distance": 1.943,
-        "strategy_memo": "【第2防衛床 (57.841)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
+        "risk_reward_ratio": 3.85,
+        "risk_distance": 0.473,
+        "reward_distance": 1.822,
+        "strategy_memo": "【第2防衛床 (57.975)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.85 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 59.5,
-        "entry_range": "59.5 付近成行",
-        "stop_loss": 57.409,
+        "entry_target": 58.75,
+        "entry_range": "58.75 付近成行",
+        "stop_loss": 57.57,
         "take_profit": 60.0,
-        "risk_reward_ratio": 0.24,
-        "risk_distance": 2.091,
-        "reward_distance": 0.5,
+        "risk_reward_ratio": 1.06,
+        "risk_distance": 1.18,
+        "reward_distance": 1.25,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 58.057,
-      "entry_range": "58.057 付近",
-      "stop_loss": 57.553,
+      "entry_target": 58.178,
+      "entry_range": "58.178 付近",
+      "stop_loss": 57.705,
       "take_profit": 60.0,
-      "risk_reward_ratio": 3.86,
-      "risk_distance": 0.504,
-      "reward_distance": 1.943,
-      "strategy_memo": "【第2防衛床 (57.841)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.86 の損小利大を強制執行。"
+      "risk_reward_ratio": 3.85,
+      "risk_distance": 0.473,
+      "reward_distance": 1.822,
+      "strategy_memo": "【第2防衛床 (57.975)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:3.85 の損小利大を強制執行。"
     }
   },
   "LE": {
@@ -1723,7 +1629,7 @@
     "action": "STRONG_BUY_SETUP",
     "action_label": "🔥 高確度ロング・スクイーズ警戒",
     "badge_color": "#00e676",
-    "score": 6.0,
+    "score": 5.5,
     "spot_price": 231.125,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1748,81 +1654,79 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(231.125)はPut Wall(230.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 220.875,
-      "ema20": 218.9314,
-      "ema50": 220.6575,
-      "atr14": 2.993,
-      "rsi14": 40.8
+      "close": 225.35,
+      "ema20": 219.5427,
+      "ema50": 220.8415,
+      "atr14": 2.737,
+      "rsi14": 62.8
     },
     "larry_forecast": {
       "symbol": "LE",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート102 (p.89)",
       "theme": "6月下旬〜7月大底から秋へ【+75%青色上昇波】（205から245へ）",
       "cycle_phase": "REBOUND",
       "cycle_direction": "UP",
       "cycle_bias_desc": "年末高アノマリーの自律反発",
       "cycle_score": 1.0,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": 1.5,
+      "total_larry_score": 1.0,
       "larry_signals": [
-        "【2026年数理サイクル】チャート102 (p.89): 年末高アノマリーの自律反発",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート102 (p.89): 年末高アノマリーの自律反発"
       ]
     },
     "signals": [
       "【COT極限】商業筋COT指数 100.0%(極限買い) ＆ ファンド指数 12.8%(歴史的ショート積層)",
       "【スマートマネー先回り】商業筋前回比+4,454枚買い増し / ファンド売り",
       "【2026年数理サイクル】チャート102 (p.89): 年末高アノマリーの自律反発",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
       "【GEX防衛構造】Put Wall支持中: 現在値(231.125)はPut Wall(230.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】中期下落トレンド（EMA20:218.9314 < EMA50:220.6575）",
+      "【トレンドフォロー】中期下落トレンド（EMA20:219.5427 < EMA50:220.8415）",
       "【モメンタム追随】20日ドンチャン高値（226.65）ブレイクアウト圏"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 230.449,
-        "entry_range": "230.449 付近",
-        "stop_loss": 229.401,
-        "take_profit": 237.931,
+        "entry_target": 230.411,
+        "entry_range": "230.411 付近",
+        "stop_loss": 229.452,
+        "take_profit": 237.255,
         "risk_reward_ratio": 7.14,
-        "risk_distance": 1.048,
-        "reward_distance": 7.482,
+        "risk_distance": 0.959,
+        "reward_distance": 6.844,
         "strategy_memo": "【Put Wall (230.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.14 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 220.875,
-        "entry_range": "220.875 付近成行",
-        "stop_loss": 214.889,
+        "entry_target": 225.35,
+        "entry_range": "225.35 付近成行",
+        "stop_loss": 219.875,
         "take_profit": 230.0,
-        "risk_reward_ratio": 1.52,
-        "risk_distance": 5.986,
-        "reward_distance": 9.125,
+        "risk_reward_ratio": 0.85,
+        "risk_distance": 5.475,
+        "reward_distance": 4.65,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 230.449,
-      "entry_range": "230.449 付近",
-      "stop_loss": 229.401,
-      "take_profit": 237.931,
+      "entry_target": 230.411,
+      "entry_range": "230.411 付近",
+      "stop_loss": 229.452,
+      "take_profit": 237.255,
       "risk_reward_ratio": 7.14,
-      "risk_distance": 1.048,
-      "reward_distance": 7.482,
+      "risk_distance": 0.959,
+      "reward_distance": 6.844,
       "strategy_memo": "【Put Wall (230.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:7.14 の損小利大を強制執行。"
     }
   },
@@ -1841,7 +1745,7 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": -1.5,
+    "score": -2.0,
     "spot_price": 105.965,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1866,42 +1770,40 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(105.965)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 106.129,
-      "ema20": 105.2384,
-      "ema50": 103.876,
-      "atr14": 0.596,
-      "rsi14": 64.5
+      "close": 106.173,
+      "ema20": 105.2426,
+      "ema50": 103.8777,
+      "atr14": 0.601,
+      "rsi14": 65.0
     },
     "larry_forecast": {
       "symbol": "DXY",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート74 (p.69)",
       "theme": "5月大底から初秋へ【+70%青色上昇波】（97.4から100.4へ）。秋以降はドル安基調",
       "cycle_phase": "DOWN",
       "cycle_direction": "DOWN",
       "cycle_bias_desc": "年末ドル需要一巡の軟調地合い",
       "cycle_score": -1.0,
-      "tdow_desc": "火曜買い",
-      "tdow_bonus": 0.5,
+      "tdow_desc": "中立",
+      "tdow_bonus": 0.0,
       "tdom_alert": "",
       "tdom_bonus": 0.0,
       "special_date_alert": "",
-      "total_larry_score": -0.5,
+      "total_larry_score": -1.0,
       "larry_signals": [
-        "【2026年数理サイクル】チャート74 (p.69): 年末ドル需要一巡の軟調地合い",
-        "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）"
+        "【2026年数理サイクル】チャート74 (p.69): 年末ドル需要一巡の軟調地合い"
       ]
     },
     "signals": [
       "【COT過熱売り】商業筋COT指数 12.6% ＆ ファンドロング過多 87.4%",
       "【2026年数理サイクル】チャート74 (p.69): 年末ドル需要一巡の軟調地合い",
-      "【曜日アノマリー（TDOW）】本日火曜買い（上昇バイアス）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (104.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(105.965)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】強気パーフェクトオーダー（現在値 105.965 > EMA20:105.2384 > EMA50:103.876 上昇トレンド継続）",
+      "【トレンドフォロー】強気パーフェクトオーダー（現在値 105.965 > EMA20:105.2426 > EMA50:103.8777 上昇トレンド継続）",
       "【モメンタム追随】20日ドンチャン高値（106.65）ブレイクアウト圏"
     ],
     "trade_plans": {},
@@ -1922,7 +1824,7 @@
     "action": "BUY_PULLBACK",
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
-    "score": 4.7,
+    "score": 4.2,
     "spot_price": 106.5,
     "cot_summary": {
       "date": "2026-12-16",
@@ -1947,80 +1849,82 @@
       "put_wall_status_desc": "Put Wall支持中: 現在値(106.5)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
-      "close": 105.9844,
-      "ema20": 106.3782,
-      "ema50": 106.3288,
-      "atr14": 0.421,
-      "rsi14": 55.8
+      "close": 105.9531,
+      "ema20": 106.3753,
+      "ema50": 106.3276,
+      "atr14": 0.424,
+      "rsi14": 55.2
     },
     "larry_forecast": {
       "symbol": "ZN",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "month": 12,
-      "weekday": 1,
-      "tdom": 16,
+      "weekday": 2,
+      "tdom": 17,
       "chart_ref": "チャート70 (p.66)",
       "theme": "初夏大底から秋・年末へ【+74%青色上昇波】（利回り低下＝債券価格急騰）",
       "cycle_phase": "YEAR_END_PEAK",
       "cycle_direction": "UP",
       "cycle_bias_desc": "【12月高値】+74%達成ターゲット圏",
       "cycle_score": 2.0,
-      "tdow_desc": "火曜中立",
-      "tdow_bonus": 0.0,
-      "tdom_alert": "🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）",
+      "tdow_desc": "水曜最弱（週の中だるみ）",
+      "tdow_bonus": -0.5,
+      "tdom_alert": "🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）",
       "tdom_bonus": 0.7,
       "special_date_alert": "",
-      "total_larry_score": 2.7,
+      "total_larry_score": 2.2,
       "larry_signals": [
         "【2026年数理サイクル】チャート70 (p.66): 【12月高値】+74%達成ターゲット圏",
-        "【日柄アノマリー（TDOM）】🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）"
+        "【曜日アノマリー（TDOW）】本日水曜最弱（週の中だるみ）（週内調整警戒）",
+        "【日柄アノマリー（TDOM）】🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）"
       ]
     },
     "signals": [
       "【2026年数理サイクル】チャート70 (p.66): 【12月高値】+74%達成ターゲット圏",
-      "【日柄アノマリー（TDOM）】🌟 本日は月の第16取引日（TDOM 16：歴史的高勝率エントリー日）",
+      "【曜日アノマリー（TDOW）】本日水曜最弱（週の中だるみ）（週内調整警戒）",
+      "【日柄アノマリー（TDOM）】🌟 本日は月の第17取引日（TDOM 17：歴史的高勝率エントリー日）",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (104.0)による下値支持が強固）",
       "【GEX防衛構造】Put Wall支持中: 現在値(106.5)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】強気パーフェクトオーダー（現在値 106.5 > EMA20:106.3782 > EMA50:106.3288 上昇トレンド継続）",
+      "【トレンドフォロー】強気パーフェクトオーダー（現在値 106.5 > EMA20:106.3753 > EMA50:106.3276 上昇トレンド継続）",
       "【モメンタム追随】20日ドンチャン高値（107.5312）ブレイクアウト圏"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
         "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
         "direction": "買い (LONG)",
-        "entry_target": 106.29,
-        "entry_range": "106.29 付近",
-        "stop_loss": 105.743,
+        "entry_target": 106.288,
+        "entry_range": "106.288 付近",
+        "stop_loss": 105.737,
         "take_profit": 109.0,
-        "risk_reward_ratio": 4.95,
-        "risk_distance": 0.547,
-        "reward_distance": 2.71,
-        "strategy_memo": "【Put Wall (104.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:4.95 の損小利大を強制執行。"
+        "risk_reward_ratio": 4.92,
+        "risk_distance": 0.551,
+        "reward_distance": 2.712,
+        "strategy_memo": "【Put Wall (104.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:4.92 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
         "direction": "買い (LONG)",
-        "entry_target": 105.984,
-        "entry_range": "105.984 付近成行",
-        "stop_loss": 105.142,
+        "entry_target": 105.953,
+        "entry_range": "105.953 付近成行",
+        "stop_loss": 105.105,
         "take_profit": 109.0,
-        "risk_reward_ratio": 3.58,
-        "risk_distance": 0.842,
-        "reward_distance": 3.016,
+        "risk_reward_ratio": 3.59,
+        "risk_distance": 0.848,
+        "reward_distance": 3.047,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
     "trade_plan": {
       "name": "🌟 【推奨】引きつけ指値プラン (神リスクリワード仕様)",
       "direction": "買い (LONG)",
-      "entry_target": 106.29,
-      "entry_range": "106.29 付近",
-      "stop_loss": 105.743,
+      "entry_target": 106.288,
+      "entry_range": "106.288 付近",
+      "stop_loss": 105.737,
       "take_profit": 109.0,
-      "risk_reward_ratio": 4.95,
-      "risk_distance": 0.547,
-      "reward_distance": 2.71,
-      "strategy_memo": "【Put Wall (104.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:4.95 の損小利大を強制執行。"
+      "risk_reward_ratio": 4.92,
+      "risk_distance": 0.551,
+      "reward_distance": 2.712,
+      "strategy_memo": "【Put Wall (104.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:4.92 の損小利大を強制執行。"
     }
   }
 }
