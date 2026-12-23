@@ -304,22 +304,5 @@
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.0299 / -0.0%）。現在の防衛ラインが機能中です。",
     "ai_summary": "💵 ドルインデックス (DXY) 分析スポット（105.79）はZero-Gamma（104.463）を大きく上回り、強固なPositive Gamma Regimeにあります。レジスタンス（Call Wall）: 105.0および109.0。サポート（Put Wall）: 103.0および104.0。トレード戦略: 安定した値動きが期待できる環境です。105.0のサポート（旧レジスタンス）付近までの押し目を丁寧に拾うロング戦略が勝率を高めます。"
-  },
-  "ZN": {
-    "symbol": "ZN",
-    "name": "米10年債 (ZN)",
-    "url": "https://k1rpapa.github.io/options-gex-radar/zn.html",
-    "as_of_info": "Expiry: 02_19_27  |  As of: 12-22-2026",
-    "spot_price": 106.0,
-    "zero_gamma": 106.1316,
-    "put_wall": 103.5,
-    "call_wall": 109.0,
-    "minor_put_wall": 104.5,
-    "minor_call_wall": 106.5,
-    "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
-    "is_positive_gamma": false,
-    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
-    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（106.00）がZG（106.13）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🇺🇸 米10年債 (ZN) 分析スポット（106.0）はZero-Gamma（106.132）の下方に位置し、Negative Gamma Regimeへ転換しました。レジスタンス（Call Wall）: 106.5および109.0（極めて巨大なGEX）。サポート（Put Wall）: 103.5および104.5（巨大なマイナスGEX）。トレード戦略: 上下に非常に巨大な壁（GEX）が存在する特殊な構造です。レジームがネガティブに転換しているため、106.132を背にした戻り売り、または104.5のPut Wallでの反発狙いの逆張りが有効ですが、急変動に注意してください。"
   }
 }
