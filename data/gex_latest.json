@@ -14,7 +14,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（7370.0）がZG（7351.0）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🇺🇸 S&P 500 (ES) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 7,350.99。アラートは「REGIME FLIP: POSITIVEへ転換（+1.1%）」を観測。マーケットのボラティリティが低下し、ディーラーが逆張り（押し目買い・戻り売り）を行う安定した重力場にあります。主要ウォール: 上値抵抗（Call Wall）は 8,000.0 および 7,800.0。下値支持（Put Wall）は 7,400.0 および 7,300.0。実践アクションプラン: スポット価格（7,370.0）はZGのわずか上方に位置し、直近のPut Wallである7,400.0付近が磁石のように機能しています。エントリー:"
+    "ai_summary": "🇺🇸 S&P 500 (ES) 分析現在のスポット価格（7,370.0）はZero-Gamma（7,350.99）を上回っており、Positive Gamma Regimeに位置しています。レジーム転換（+1.1%）により市場は安定を取り戻しつつあります。レジスタンス（Call Wall）: 7,800.0および8000.0に厚い壁が形成されています。サポート（Put Wall）: 直近の下値支持線は7,400.0（Put GEX: -119.67）および7,300.0です。トレード戦略: 押し目買い優位の相場です。7,350〜7,400のサポート帯までの下落を待ち、ロング（買い）エントリーを狙います。損切りはZero-Gamma（7,350.99）割れ、利確は上方のCall Wall手前と"
   },
   "NQ": {
     "symbol": "NQ",
@@ -31,7 +31,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -408.2648 / -1.5%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "💻 NASDAQ 100 (NQ) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 26,661.429。アラートは「ZG STABLE: 安定レジーム維持（-1.5%）」。スポット価格（26,322.7）はZGを下回っており、ディーラーが順張り（下落時は売り増し）でボラティリティを加速させる不安定な重力場です。主要ウォール: 上値抵抗（Call Wall）は 27,000.0。下値支持（Put Wall）は 27,000.0（巨大な負のガンマ集中）、次いで 26,000.0。実践アクションプラン: ネガティブガンマ下では下落トレンドが加速しやすいため、逆張り（安値拾い）は厳禁です。エントリー: 26,000のPu"
+    "ai_summary": "💻 NASDAQ 100 (NQ) 分析スポット価格（26,322.7）はZero-Gamma（26,661.429）を下回っており、Negative Gamma Regimeにあります。ボラティリティの拡大とパニック売りに警戒が必要です。レジスタンス（Call Wall）: 27,000.0に強烈な壁（Call/Put共通）が存在します。サポート（Put Wall）: 26,000.0（Put GEX: -95.12）が下値の防衛ラインとなります。トレード戦略: 逆張りは禁物です。Zero-Gamma（26,661）を明確に上抜けるまでは戻り売り方針を維持します。エントリーはスポットがレジスタンスに近づいた時、損切りはレジスタンス突破時、利確はPut Wall手前の26,000付近です。"
   },
   "GC": {
     "symbol": "GC",
@@ -48,7 +48,7 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +1.18 / +0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🥇 ゴールド (GC) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 3,640.463。アラートは「ZG STABLE: 安定レジーム維持（変動なし）」。スポット価格（3,677.95）はZGの上方に位置し、値動きが穏やかで押し目が機能しやすい環境です。主要ウォール: 上値抵抗（Call Wall）は 3,900.0 / 3,600.0。下値支持（Put Wall）は 3,500.0 および 3,600.0。実践アクションプラン: 堅調な推移が期待できるため、ディップ（押し目）を狙った順張り戦略が有効です。エントリー: Zero-Gamma（3,640付近）や3,600のサポート帯への下落時に押し目買い。利確: "
+    "ai_summary": "🥇 ゴールド (GC) 分析スポット（3,677.95）はZero-Gamma（3,640.463）の上方に位置し、Positive Gamma Regimeを維持しています。レジスタンス（Call Wall）: 3,600.0および3,900.0に分厚いコールウォールがあります。サポート（Put Wall）: 3,500.0と3,600.0が強力なサポート帯です。トレード戦略: ディップ（押し目）での買いが有効です。Zero-Gamma近辺（3,640前後）または3,600のサポートでのロングを推奨。損切りは3,590割れ、利確は3,900手前をターゲットとします。"
   },
   "SI": {
     "symbol": "SI",
@@ -65,24 +65,24 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.12 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🥈 シルバー (SI) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 43.608。アラートは「ZG STABLE: 安定レジーム維持（+0.3%）」。スポット価格（42.312）はZGを下回っており、ボラティリティ拡大に対する警戒が必要です。主要ウォール: 上値抵抗（Call Wall）は 60.0 および 55.0。下値支持（Put Wall）は 40.0 および 35.0。実践アクションプラン: ネガティブガンマ環境下では価格変動が荒くなります。エントリー: 40.0のPut Wall付近までの下落を引き付けてからの打診買い、もしくはZG（43.6）を回復・定着してからのトレンドフォロー。利確: 43.6（"
+    "ai_summary": "🥈 シルバー (SI) 分析スポット（42.312）はZero-Gamma（43.608）の下方にあり、Negative Gamma Regimeで推移しています。レジスタンス（Call Wall）: 55.0および60.0のはるか上方に位置しています。サポート（Put Wall）: 40.0（Put GEX: -2.67）が目先の生命線です。トレード戦略: ボラティリティに注意が必要な環境です。40.0のサポートまでの下落を警戒しつつ、基本は戻り売り、または40.0タッチでの短期的リバウンド狙いに限定します。"
   },
   "PL": {
     "symbol": "PL",
     "name": "プラチナ (PL)",
     "url": "https://k1rpapa.github.io/options-gex-radar/pl.html",
-    "as_of_info": "Expiry: 12_16_26  |  As of: 12-12-2026",
-    "spot_price": 1287.7,
-    "zero_gamma": 1295.8108,
-    "put_wall": 1300.0,
-    "call_wall": 1300.0,
-    "minor_put_wall": 1450.0,
-    "minor_call_wall": 1400.0,
+    "as_of_info": "Expiry: 03_17_27  |  As of: 12-22-2026",
+    "spot_price": 1307.0,
+    "zero_gamma": 1399.0451,
+    "put_wall": 1500.0,
+    "call_wall": 1900.0,
+    "minor_put_wall": 1300.0,
+    "minor_call_wall": 1450.0,
     "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
     "is_positive_gamma": false,
-    "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急落 🔻",
-    "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急落 🔻 ZGが直近比較で -70.8860 (-5.2%) 大幅変動（1366.7 ➔ 1295.8）。ZGが急低下したため、Positive Gamma圏が拡大し、相場が安定・レンジ回帰（Gamma Pinning）しやすくなっています。",
-    "ai_summary": "✨ プラチナ (PL) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 1,295.811。アラートは「ZG SPIKE ALERT: Zero-Gamma 急落 🔻（-5.2%）」。スポット価格（1,287.7）はZGを下回っており、売り圧力が強まりやすい環境です。主要ウォール: 上値抵抗（Call Wall）は 1,300.0。下値支持（Put Wall）は 1,300.0 および 1,450.0。実践アクションプラン: ネガティブガンマかつZG急落のショックが残るため、積極的な買いはリスクが高くなります。エントリー: 1,300の壁を上方に完全にブレイクし、ポジティブレジームへ回帰したことを確認してから買い。"
+    "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀",
+    "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀 ZGが直近比較で +103.23 (+8.0%) 大幅変動（1295.8 ➔ 1399.0）。ZGが大幅に切り上がったため、SpotがNegative Gamma圏へ転落しやすく、ボラティリティ急拡大・下落スクイーズへの警戒が必要です。",
+    "ai_summary": "✨ プラチナ (PL) 分析スポット（1,307.0）に対しZero-Gamma（1,399.045）が大きく上方に位置しており、Negative Gamma Regimeです。さらにZG急騰（+8.0%）が観測され、ボラティリティ急拡大リスクがあります。レジスタンス（Call Wall）: 1,450.0および1,900.0。サポート（Put Wall）: 1,300.0（スポット近傍）および1,500.0。トレード戦略: ZGが大きく上方にあるため、市場メーカーのヘッジ売りが下値を押し下げやすい環境です。1,300のサポート割れに厳重注意し、ショート優位または手出し無用の局面です。"
   },
   "CL": {
     "symbol": "CL",
@@ -99,7 +99,7 @@
     "is_positive_gamma": true,
     "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急落 🔻",
     "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急落 🔻 ZGが直近比較で -7.1917 (-8.5%) 大幅変動（84.45 ➔ 77.26）。ZGが急低下したため、Positive Gamma圏が拡大し、相場が安定・レンジ回帰（Gamma Pinning）しやすくなっています。",
-    "ai_summary": "🛢️ 原油 (CL) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 77.263。アラートは「ZG SPIKE ALERT: Zero-Gamma 急落 🔻（-8.5%）」と大きな変動を記録。スポット価格（77.33）はZGとほぼ同水準に位置しています。主要ウォール: 上値抵抗（Call Wall）は 80.0。下値支持（Put Wall）は 80.0（同ストライクにコール・プットが集中）および 75.0。実践アクションプラン: ZGの大幅急落により重力場のバランスが変化しています。現在はポジティブ維持ですが慎重な判断が必要です。エントリー: 75.0のPut Wall周辺まで押したところでのスイングロング。利確:"
+    "ai_summary": "🛢️ 原油 (CL) 分析スポット（77.33）はZero-Gamma（77.263）の近傍ですが、Zero-Gammaの急落（-8.5%）が発生しており、相場の地合いが急変しています。レジスタンス（Call Wall）: 80.0に強力なコールとプットの壁が同居しています。サポート（Put Wall）: 80.0および75.0（Put GEX: -44.45）。トレード戦略: ZG急落によるレジスタンス・サポートの流動性変化に注意。80.0の壁をブレイクできるかが最大の焦点です。80.0超えを確認してからの順張り、または75.0までの調整を待つ慎重なアプローチが求められます。"
   },
   "NG": {
     "symbol": "NG",
@@ -116,7 +116,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀",
     "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀 ZGが直近比較で +0.82 (+34.0%) 大幅変動（2.42 ➔ 3.24）。ZGが大幅に切り上がったため、SpotがNegative Gamma圏へ転落しやすく、ボラティリティ急拡大・下落スクイーズへの警戒が必要です。",
-    "ai_summary": "🔥 天然ガス (NG) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 3.239。アラートは「ZG SPIKE ALERT: Zero-Gamma 急騰 🚀（+34.0%）」と異次元の急変動。スポット価格（3.146）はZGの直下に位置しています。主要ウォール: 上値抵抗（Call Wall）は 3.5。下値支持（Put Wall）は 2.7 および 2.8。実践アクションプラン: ZGが急騰したことでボラティリティが急拡大しています。乱高下に巻き込まれないよう注意が必要です。エントリー: スポットがZG（3.239）を明確に上抜けて定着した、または下値のPut Wall（2.8〜2.7）付近までクラッシュした局"
+    "ai_summary": "🔥 天然ガス (NG) 分析スポット（3.146）はZero-Gamma（3.239）の下方にあり、Negative GammaかつZG急騰（+34.0%）という極めてアグレッシブなアラートが点灯しています。レジスタンス（Call Wall）: 3.4および3.5。サポート（Put Wall）: 2.8および2.7。トレード戦略: 激しい価格変動（ボラティリティ・スパイク）が予想されます。ポジションサイズを通常の半分以下に落とし、3.239（Zero-Gamma）を背にした戻り売り、または2.8近辺でのスキャルピングに徹してください。"
   },
   "HG": {
     "symbol": "HG",
@@ -133,7 +133,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.0172 / -0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🧱 銅 (HG) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 5.861。アラートは「ZG STABLE: 安定レジーム維持（-0.3%）」。スポット価格（5.45）はZGを大きく下回っており、ネガティブガンマによる下落圧力が継続しています。主要ウォール: 上値抵抗（Call Wall）は 6.0。下値支持（Put Wall）は 5.25 および 5.0。-実践アクションプラン: スポットとZGの乖離が大きいため、下値の壁を意識したトレードになります。エントリー: 5.25の強力なPut Wall周辺での反発狙い（デイトレードの買い）。利確: 5.75〜5.86（ZG近辺）。損切り: 5.25のPut Wall"
+    "ai_summary": "🧱 銅 (HG) 分析スポット（5.45）はZero-Gamma（5.861）を下回っており、Negative Gamma Regimeを維持しています。レジスタンス（Call Wall）: 6.0および7.0。サポート（Put Wall）: 5.25（Put GEX: -8.61）に巨大なプットの壁があります。トレード戦略: 5.25のPut Wallが強力な下値支持として機能するかどうかが分岐点です。5.25付近での反発を確認した押し目買い、あるいは5.25割れを起点とした追撃売りが検討されます。"
   },
   "ZS": {
     "symbol": "ZS",
@@ -150,7 +150,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（1230.0）がZG（1217.7）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🌱 大豆 (ZS) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 1,217.699。アラートは「REGIME FLIP: POSITIVEへ転換（+0.7%）」。スポット価格（1,230.0）はZGの上に位置し、買い手優位の安定した市場環境です。主要ウォール: 上値抵抗（Call Wall）は 1,250.0 および 1,230.0。下値支持（Put Wall）は 1,200.0 および 1,250.0。実践アクションプラン: レジームがポジティブに転換したため、押し目買いが有効です。エントリー: Zero-Gamma（1,217）や1,230の壁付近への調整時にロング。利確: 1,250のCall Wall。損"
+    "ai_summary": "🌱 大豆 (ZS) 分析スポット（1,230.0）はZero-Gamma（1,217.699）を上抜け、Positive Gamma Regimeへ転換（+0.7%）しました。レジスタンス（Call Wall）: 1,230.0および1,250.0。サポート（Put Wall）: 1,200.0および1,250.0。トレード戦略: レジーム転換により安定感が増しています。Zero-Gamma（1,217）および1,200のサポートを背にしてロング（押し目買い）を構築。利確は1,250のCall Wallをターゲットにします。"
   },
   "ZC": {
     "symbol": "ZC",
@@ -167,24 +167,24 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -6.5144 / -1.4%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🌽 トウモロコシ (ZC) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 458.693。アラートは「ZG STABLE: 安定レジーム維持（-1.4%）」。スポット価格（440.0）はZGの下方に位置しています。主要ウォール: 上値抵抗（Call Wall）は 460.0。下値支持（Put Wall）は 440.0 および 450.0。実践アクションプラン: 現在のスポット価格は下値支持である440.0のPut Wallに直接タッチしています。エントリー: 440.0のPut Wallでの反発を確認しての短期ロング、あるいはネガティブ継続を考慮し440割れでのショート。利確: 450〜458（ZG近辺）。損切り"
+    "ai_summary": "🌽 トウモロコシ (ZC) 分析スポット（440.0）はZero-Gamma（458.693）を下回っており、Negative Gamma Regimeにあります。レジスタンス（Call Wall）: 460.0および470.0。サポート（Put Wall）: 440.0（Put GEX: -18.43）に巨大なプットの壁があります。トレード戦略: 現在スポットが440.0のPut Wall上に位置しています。ここでの踏みとどまりを期待した短期的ロング、または440割れを確認した下値拡大への警戒（売り方針）が必要です。"
   },
   "ZW": {
     "symbol": "ZW",
     "name": "小麦 (ZW)",
     "url": "https://k1rpapa.github.io/options-gex-radar/zw.html",
-    "as_of_info": "Expiry: 02_19_27  |  As of: 12-21-2026",
-    "spot_price": 560.0,
-    "zero_gamma": 574.1945,
+    "as_of_info": "Expiry: 02_19_27  |  As of: 12-22-2026",
+    "spot_price": 550.0,
+    "zero_gamma": 572.8696,
     "put_wall": 600.0,
     "call_wall": 600.0,
-    "minor_put_wall": 550.0,
-    "minor_call_wall": 650.0,
+    "minor_put_wall": 540.0,
+    "minor_call_wall": 575.0,
     "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.3402 / -0.1%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🌾 小麦 (ZW) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 574.195。アラートは「ZG STABLE: 安定レジーム維持（-0.1%）」。スポット価格（560.0）はZGを下回っており、慎重なスタンスが求められます。主要ウォール: 上値抵抗（Call Wall）は 600.0。下値支持（Put Wall）は 600.0 および 550.0。実践アクションプラン: ネガティブガンマ下での低調な推移が予想されます。エントリー: 550.0のPut Wall付近までの下落を待ってからの押し目買い、またはZG（574）突破を確認してのエントリー。利確: 574（ZG）または600のウォール手前。損切り: 55"
+    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -1.3249 / -0.2%）。現在の防衛ラインが機能中です。",
+    "ai_summary": "🌾 小麦 (ZW) 分析スポット（550.0）はZero-Gamma（572.87）の下方に位置し、Negative Gamma Regimeです。レジスタンス（Call Wall）: 575.0および600.0。サポート（Put Wall）: 540.0および600.0。トレード戦略: 上値が重い状態が続いています。572.87のZero-Gammaや575のレジスタンスに向けた戻りがあれば、そこを叩く（戻り売り）戦略が優位です。損切りはレジスタンス突破時。"
   },
   "SB": {
     "symbol": "SB",
@@ -201,24 +201,24 @@
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0464 / +0.3%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🍬 砂糖 (SB) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 18.08。アラートは「ZG STABLE: 安定レジーム維持（+0.3%）」。スポット価格（20.24）はZGを大きく上回っており、非常に安定した上昇トレンドの重力場です。主要ウォール: 上値抵抗（Call Wall）は 21.0 および 20.0。下値支持（Put Wall）は 17.0 および 18.0。実践アクションプラン: 堅調なポジティブガンマ環境を活かした順張りが最適です。エントリー: 20.0のCall/Put壁付近、またはマイルドな押し目形成時にロング。利確: 21.0のCall Wall。損切り: 19.5など直近サポート割れ、ま"
+    "ai_summary": "🍬 砂糖 (SB) 分析スポット（20.24）はZero-Gamma（18.08）を大きく上回り、強固なPositive Gamma Regimeを維持しています。レジスタンス（Call Wall）: 20.0および21.0。サポート（Put Wall）: 17.0および18.0。トレード戦略: 押し目買いの好環境です。20.0の壁がサポートに転換しているため、20.0付近までの軽微な調整を狙ったロングエントリーが有効です。損切りはZero-Gamma（18.08）割れ。"
   },
   "CT": {
     "symbol": "CT",
     "name": "コットン (CT)",
     "url": "https://k1rpapa.github.io/options-gex-radar/ct.html",
-    "as_of_info": "Expiry: 02_05_27  |  As of: 12-21-2026",
-    "spot_price": 89.6,
-    "zero_gamma": 89.057,
-    "put_wall": 85.0,
+    "as_of_info": "Expiry: 02_05_27  |  As of: 12-22-2026",
+    "spot_price": 90.11,
+    "zero_gamma": 89.081,
+    "put_wall": 88.0,
     "call_wall": 90.0,
-    "minor_put_wall": 88.0,
-    "minor_call_wall": 85.0,
+    "minor_put_wall": 81.0,
+    "minor_call_wall": 95.0,
     "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
     "is_positive_gamma": true,
-    "alert_title": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀",
-    "alert_text": "ZG SPIKE ALERT: Zero-Gamma 急騰 🚀 ZGが直近比較で +5.90 (+7.1%) 大幅変動（83.16 ➔ 89.06）。ZGが大幅に切り上がったため、SpotがNegative Gamma圏へ転落しやすく、ボラティリティ急拡大・下落スクイーズへの警戒が必要です。",
-    "ai_summary": "🧵 コットン (CT) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 89.057。アラートは「ZG SPIKE ALERT: Zero-Gamma 急騰 🚀（+7.1%）」。スポット価格（89.6）はZGの直上に位置しています。主要ウォール: 上値抵抗（Call Wall）は 90.0 および 85.0。下値支持（Put Wall）は 85.0 および 88.0。実践アクションプラン: ZG急騰とポジティブ転換により、上値を目指しやすい環境です。エントリー: 88.0〜89.0の直近サポート帯（Put Wall）への押し目買い。利確: 90.0の強力なCall Wall。損切り: ZG（89.0）および88.0の"
+    "alert_title": "ZG STABLE: 安定レジーム維持",
+    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0240 / +0.0%）。現在の防衛ラインが機能中です。",
+    "ai_summary": "🧵 コットン (CT) 分析スポット（90.11）はZero-Gamma（89.081）のやや上方にあり、Positive Gamma Regimeです。レジスタンス（Call Wall）: 90.0および95.0。サポート（Put Wall）: 88.0および81.0。トレード戦略: 90.0のコール・ウォール周辺で値動きが膠着しやすい状態です。89〜90の帯域をサポートとした押し目買い、あるいは95.0に向けたブレイクアウト狙いが考えられます。"
   },
   "CC": {
     "symbol": "CC",
@@ -235,7 +235,7 @@
     "is_positive_gamma": false,
     "alert_title": "ZG STABLE: 安定レジーム維持",
     "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.0550 / +0.0%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "🍫 ココア (CC) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 5,282.241。アラートは「ZG STABLE: 安定レジーム維持（変動なし）」。スポット価格（5,271.0）はZGのすぐ下に位置しています。主要ウォール: 上値抵抗（Call Wall）は 6,000.0 および 5,500.0。下値支持（Put Wall）は 4,500.0 および 5,000.0。/実践アクションプラン: 巨大なレンジ内でのネガティブ推移です。ZG（5,282）が強力なレジスタンスとして機能しています。エントリー: 5,000のPut Wall付近への下落時の押し目買い、あるいはZG（5,282）のブレイクアウト狙い。"
+    "ai_summary": "🍫 ココア (CC) 分析スポット（5,271.0）はZero-Gamma（5,282.241）の直下に位置し、Negative Gamma Regimeです。レジスタンス（Call Wall）: 5,500.0および6,000.0。サポート（Put Wall）: 4,500.0および5,000.0。トレード戦略: Zero-Gamma（5,282）が目前のレジスタンスとして機能しています。この価格帯からの押し戻しを狙ったショート、あるいは5,000のプットウォールまでの下落を想定したトレードが基本です。"
   },
   "KC": {
     "symbol": "KC",
@@ -252,7 +252,7 @@
     "is_positive_gamma": true,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（286.32）がZG（277.56）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "☕ コーヒー (KC) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 277.561。アラートは「REGIME FLIP: POSITIVEへ転換（-0.1%）」。スポット価格（286.32）はZGを上回っており、押し目買いが優位な重力場です。主要ウォール: 上値抵抗（Call Wall）は 300.0 および 310.0。下値支持（Put Wall）は 260.0 および 250.0。実践アクションプラン: ポジティブ転換により上値余地が広がっています。エントリー: 277.5（ZG）近辺や280の心理的節目への調整時におけるロング。利確: 300.0のCall Wall。損切り: ZG（277.5）を下回って推"
+    "ai_summary": "☕ コーヒー (KC) 分析スポット（286.32）はZero-Gamma（277.561）を上回っており、Positive Gamma Regimeへ転換しました。レジスタンス（Call Wall）: 300.0および310.0。サポート（Put Wall）: 250.0および260.0。トレード戦略: ポジティブガンマへの移行により市場が安定化しました。277〜280付近への押し目があれば積極的にロングを拾い、300.0のCall Wallをターゲットにした利益確定を目指します。"
   },
   "HE": {
     "symbol": "HE",
@@ -269,7 +269,7 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（59.50）がZG（60.64）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🐷 豚肉 (HE) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 60.642。アラートは「REGIME FLIP: NEGATIVEへ転換（+5.0%）」。スポット価格（59.5）はZGを下回っており、ボラティリティ拡大への警戒が必要です。主要ウォール: 上値抵抗（Call Wall）は 60.0。下値支持（Put Wall）は 60.0 および 56.0。実践アクションプラン: ネガティブガンマへの転換直後であり、上下に振られやすい相場です。エントリー: 56.0のPut Wall付近までの下落を待つか、60.0のZG/レジスタンスを完全に上抜けてポジティブ回帰したのを確認してからエントリー。利確: 60.0"
+    "ai_summary": "🐷 豚肉 (HE) 分析スポット（59.5）はZero-Gamma（60.642）を下回り、Negative Gamma Regimeへ転換（+5.0%）しました。レジスタンス（Call Wall）: 56.0および60.0。サポート（Put Wall）: 56.0および60.0。トレード戦略: レジーム転換によりボラティリティ拡大リスクが高まっています。60.0のZero-Gammaラインを上抜けるまでは、戻り売り戦略を基本とします。"
   },
   "LE": {
     "symbol": "LE",
@@ -286,15 +286,15 @@
     "is_positive_gamma": false,
     "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
     "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（231.12）がZG（231.50）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🐂 生牛 (LE) 分析レジーム状態: NEGATIVE GAMMA REGIME (パニック売り警戒)Zero-Gamma・アラート: ZGは 231.5。アラートは「REGIME FLIP: NEGATIVEへ転換（+3.0%）」。スポット価格（231.125）はZGのすぐ下に位置しています。主要ウォール: 上値抵抗（Call Wall）は 230.0 および 236.0。下値支持（Put Wall）は 230.0 および 220.0。実践アクションプラン: スポットがZG（231.5）と230の壁に挟まれた攻防の局面です。ネガティブ転換中のため過信は禁物。エントリー: 230のPut Wallでのサポートを確認した短期ロング、または220の壁までの下落待ち。利確: 236のCall W"
+    "ai_summary": "🐂 生牛 (LE) 分析スポット（231.125）はZero-Gamma（231.5）のわずか下方に位置し、Negative Gammaへ転換しています。レジスタンス（Call Wall）: 230.0および236.0。サポート（Put Wall）: 230.0および220.0。トレード戦略: Zero-Gamma（231.5）と230の壁が目前に迫っており、上下どちらに抜けてもトレンドが加速しやすい状態です。231.5を上抜ければロング、230割れならショートのブレイクアウト戦略が推奨されます。"
   },
   "DXY": {
     "symbol": "DXY",
     "name": "ドルインデックス (DXY)",
     "url": "https://k1rpapa.github.io/options-gex-radar/dxy.html",
-    "as_of_info": "Expiry: 03_06_27  |  As of: 12-19-2026",
-    "spot_price": 105.965,
-    "zero_gamma": 104.4934,
+    "as_of_info": "Expiry: 03_06_27  |  As of: 12-22-2026",
+    "spot_price": 105.79,
+    "zero_gamma": 104.4635,
     "put_wall": 104.0,
     "call_wall": 105.0,
     "minor_put_wall": 103.0,
@@ -302,24 +302,24 @@
     "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
     "is_positive_gamma": true,
     "alert_title": "ZG STABLE: 安定レジーム維持",
-    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 +0.36 / +0.4%）。現在の防衛ラインが機能中です。",
-    "ai_summary": "💵 ドルインデックス (DXY) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 104.493。アラートは「ZG STABLE: 安定レジーム維持（+0.4%）」。スポット価格（105.965）はZGのはるか上方に位置し、非常に安定した強気相場です。主要ウォール: 上値抵抗（Call Wall）は 105.0 および 109.0。下値支持（Put Wall）は 104.0 および 103.0。実践アクションプラン: 堅調なトレンドが継続中ですが、ZG（104.49）との乖離に注意。エントリー: 105.0の壁付近やZGに向かって押した局面での押し目買い。利確: 109.0のCall Wall手前。損切り: ZG（1"
+    "alert_text": "ZG STABLE: 安定レジーム維持 Zero-Gammaは安定推移しています（前日比 -0.0299 / -0.0%）。現在の防衛ラインが機能中です。",
+    "ai_summary": "💵 ドルインデックス (DXY) 分析スポット（105.79）はZero-Gamma（104.463）を大きく上回り、強固なPositive Gamma Regimeにあります。レジスタンス（Call Wall）: 105.0および109.0。サポート（Put Wall）: 103.0および104.0。トレード戦略: 安定した値動きが期待できる環境です。105.0のサポート（旧レジスタンス）付近までの押し目を丁寧に拾うロング戦略が勝率を高めます。"
   },
   "ZN": {
     "symbol": "ZN",
     "name": "米10年債 (ZN)",
     "url": "https://k1rpapa.github.io/options-gex-radar/zn.html",
-    "as_of_info": "Expiry: 02_19_27  |  As of: 12-13-2026",
-    "spot_price": 106.5,
-    "zero_gamma": 106.1469,
-    "put_wall": 104.0,
+    "as_of_info": "Expiry: 02_19_27  |  As of: 12-22-2026",
+    "spot_price": 106.0,
+    "zero_gamma": 106.1316,
+    "put_wall": 103.5,
     "call_wall": 109.0,
     "minor_put_wall": 104.5,
-    "minor_call_wall": 108.0,
-    "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
-    "is_positive_gamma": true,
-    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位)",
-    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ POSITIVE (押し目優位) Spot価格（106.50）がZG（106.15）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
-    "ai_summary": "🇺🇸 米10年債 (ZN) 分析レジーム状態: POSITIVE GAMMA REGIME (押し目買い優位)Zero-Gamma・アラート: ZGは 106.147。アラートは「REGIME FLIP: POSITIVEへ転換（-0.2%）」。スポット価格（106.5）はZGの直上に位置しています。主要ウォール: 上値抵抗（Call Wall）は 109.0（極めて巨大なGEX）および 108.0。下値支持（Put Wall）は 104.0 および 104.5（こちらも膨大なGEXが集中）。実践アクションプラン: 圧倒的な上下の壁（巨大ウォール）に挟まれた鉄壁のレンジ相場です。エントリー: Zero-Gamma（106.1）や106.0付近への押し目でのロング。利確: 108.0〜109."
+    "minor_call_wall": 106.5,
+    "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
+    "is_positive_gamma": false,
+    "alert_title": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒)",
+    "alert_text": "REGIME FLIP: ガンマ・レジーム転換 ➔ NEGATIVE (ボラ拡大警戒) Spot価格（106.00）がZG（106.13）と交差し、レジームが反転しました。トレード戦略の切り替えを推奨します。",
+    "ai_summary": "🇺🇸 米10年債 (ZN) 分析スポット（106.0）はZero-Gamma（106.132）の下方に位置し、Negative Gamma Regimeへ転換しました。レジスタンス（Call Wall）: 106.5および109.0（極めて巨大なGEX）。サポート（Put Wall）: 103.5および104.5（巨大なマイナスGEX）。トレード戦略: 上下に非常に巨大な壁（GEX）が存在する特殊な構造です。レジームがネガティブに転換しているため、106.132を背にした戻り売り、または104.5のPut Wallでの反発狙いの逆張りが有効ですが、急変動に注意してください。"
   }
 }
