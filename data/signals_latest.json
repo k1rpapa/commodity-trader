@@ -129,8 +129,8 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": 0.5,
-    "spot_price": 26322.7,
+    "score": 1.5,
+    "spot_price": 28272.25,
     "cot_summary": {
       "date": "2026-12-21",
       "commercial_index": 21.6,
@@ -143,15 +143,15 @@
       "cot_lag_note": "最新集計基準日: 2026-12-21（CFTC週2回発表: 月曜時点➔水曜発表 / 水曜時点➔金曜発表、ラグ2営業日）"
     },
     "gex_summary": {
-      "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
-      "is_positive": false,
-      "zero_gamma": 26661.4286,
-      "put_wall": 27000.0,
-      "call_wall": 27000.0,
-      "put_wall_inverted": true,
-      "effective_floor": 25898.082,
-      "floor_label": "第2防衛床 (25898.082)",
-      "put_wall_status_desc": "Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25898.082)】に移行。"
+      "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
+      "is_positive": true,
+      "zero_gamma": 27493.2432,
+      "put_wall": 25000.0,
+      "call_wall": 29500.0,
+      "put_wall_inverted": false,
+      "effective_floor": 25000.0,
+      "floor_label": "Put Wall (25000.0)",
+      "put_wall_status_desc": "Put Wall支持中: 現在値(28272.25)はPut Wall(25000.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
       "close": 28272.5,
@@ -184,9 +184,10 @@
     },
     "signals": [
       "【2026年数理サイクル】チャート4 (p.8 米国株連動): 年末高値圏到達",
-      "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall割れ（一時的レジスタンス化）: 現在値(26322.7)はPW(27000.0)の下方にあり、27000.0は戻りを叩く上値抵抗として意識。実質防衛床は【第2防衛床 (25898.082)】に移行。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 26322.7 < EMA20:27274.3175 < EMA50:27739.9089 下落トレンド継続）"
+      "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (25000.0)による下値支持が強固）",
+      "【GEX防衛構造】Put Wall支持中: 現在値(28272.25)はPut Wall(25000.0)の上にあり、強固な機関買い支え床として機能。",
+      "【トレンドフォロー】中期下落トレンド（EMA20:27274.3175 < EMA50:27739.9089）",
+      "【モメンタム追随】20日ドンチャン高値（28389.5）ブレイクアウト圏"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -207,7 +208,7 @@
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
     "score": 2.5,
-    "spot_price": 3677.95,
+    "spot_price": 3646.8,
     "cot_summary": {
       "date": "2026-12-21",
       "commercial_index": 79.0,
@@ -222,13 +223,13 @@
     "gex_summary": {
       "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
       "is_positive": true,
-      "zero_gamma": 3640.4626,
+      "zero_gamma": 3642.8666,
       "put_wall": 3500.0,
-      "call_wall": 3900.0,
+      "call_wall": 3600.0,
       "put_wall_inverted": false,
       "effective_floor": 3500.0,
       "floor_label": "Put Wall (3500.0)",
-      "put_wall_status_desc": "Put Wall支持中: 現在値(3677.95)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。"
+      "put_wall_status_desc": "Put Wall支持中: 現在値(3646.8)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
       "close": 3646.7,
@@ -263,8 +264,8 @@
       "【COT追い風】商業筋COT指数 79.0% 買い越し基調",
       "【2026年数理サイクル】チャート84 (p.76): 年間高値圏到達",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (3500.0)による下値支持が強固）",
-      "【GEX防衛構造】Put Wall支持中: 現在値(3677.95)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 3677.95 < EMA20:3703.7129 < EMA50:3837.9092 下落トレンド継続）"
+      "【GEX防衛構造】Put Wall支持中: 現在値(3646.8)はPut Wall(3500.0)の上にあり、強固な機関買い支え床として機能。",
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 3646.8 < EMA20:3703.7129 < EMA50:3837.9092 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
@@ -273,11 +274,11 @@
         "entry_target": 3513.466,
         "entry_range": "3513.466 付近",
         "stop_loss": 3482.046,
-        "take_profit": 3900.0,
-        "risk_reward_ratio": 12.3,
+        "take_profit": 3600.0,
+        "risk_reward_ratio": 2.75,
         "risk_distance": 31.42,
-        "reward_distance": 386.534,
-        "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.3 の損小利大を強制執行。"
+        "reward_distance": 86.534,
+        "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.75 の損小利大を強制執行。"
       },
       "market_plan": {
         "name": "⚡ 成行・即時追随プラン",
@@ -285,10 +286,10 @@
         "entry_target": 3646.7,
         "entry_range": "3646.7 付近成行",
         "stop_loss": 3473.069,
-        "take_profit": 3900.0,
-        "risk_reward_ratio": 1.46,
+        "take_profit": 3993.962,
+        "risk_reward_ratio": 2.0,
         "risk_distance": 173.631,
-        "reward_distance": 253.3,
+        "reward_distance": 347.262,
         "strategy_memo": "急反発に乗り遅れないための成行エントリー。SL幅が広がるためロット数を半分以下に落とすことが必須。"
       }
     },
@@ -298,11 +299,11 @@
       "entry_target": 3513.466,
       "entry_range": "3513.466 付近",
       "stop_loss": 3482.046,
-      "take_profit": 3900.0,
-      "risk_reward_ratio": 12.3,
+      "take_profit": 3600.0,
+      "risk_reward_ratio": 2.75,
       "risk_distance": 31.42,
-      "reward_distance": 386.534,
-      "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:12.3 の損小利大を強制執行。"
+      "reward_distance": 86.534,
+      "strategy_memo": "【Put Wall (3500.0)】への押し目をミリ単位で引きつける指値。SLを直下にタイト配置し、RR 1:2.75 の損小利大を強制執行。"
     }
   },
   "SI": {
@@ -321,7 +322,7 @@
     "action_label": "🟢 押し目買い検討ゾーン",
     "badge_color": "#44c265",
     "score": 4.0,
-    "spot_price": 42.312,
+    "spot_price": 42.756,
     "cot_summary": {
       "date": "2026-12-21",
       "commercial_index": 100.0,
@@ -334,15 +335,15 @@
       "cot_lag_note": "最新集計基準日: 2026-12-21（CFTC週2回発表: 月曜時点➔水曜発表 / 水曜時点➔金曜発表、ラグ2営業日）"
     },
     "gex_summary": {
-      "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
-      "is_positive": false,
-      "zero_gamma": 43.6081,
+      "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
+      "is_positive": true,
+      "zero_gamma": 42.5,
       "put_wall": 40.0,
       "call_wall": 60.0,
       "put_wall_inverted": false,
       "effective_floor": 40.0,
       "floor_label": "Put Wall (40.0)",
-      "put_wall_status_desc": "Put Wall支持中: 現在値(42.312)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。"
+      "put_wall_status_desc": "Put Wall支持中: 現在値(42.756)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
       "close": 42.424,
@@ -376,9 +377,9 @@
     "signals": [
       "【COT極限】商業筋COT指数 100.0%(極限買い) ＆ ファンド指数 10.1%(歴史的ショート積層)",
       "【2026年数理サイクル】チャート87 (p.78): 年末ターゲット（65ドル超）到達ゾーン",
-      "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall支持中: 現在値(42.312)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 42.312 < EMA20:43.4042 < EMA50:47.5993 下落トレンド継続）"
+      "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (40.0)による下値支持が強固）",
+      "【GEX防衛構造】Put Wall支持中: 現在値(42.756)はPut Wall(40.0)の上にあり、強固な機関買い支え床として機能。",
+      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 42.756 < EMA20:43.4042 < EMA50:47.5993 下落トレンド継続）"
     ],
     "trade_plans": {
       "recommended_limit_plan": {
@@ -778,8 +779,8 @@
     "action": "NEUTRAL",
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
-    "score": 0.5,
-    "spot_price": 5.4505,
+    "score": 1.0,
+    "spot_price": 5.5135,
     "cot_summary": {
       "date": "2026-12-21",
       "commercial_index": 67.6,
@@ -794,13 +795,13 @@
     "gex_summary": {
       "regime": "● NEGATIVE GAMMA REGIME (パニック売り警戒)",
       "is_positive": false,
-      "zero_gamma": 5.8615,
+      "zero_gamma": 5.7756,
       "put_wall": 5.25,
       "call_wall": 6.0,
       "put_wall_inverted": false,
       "effective_floor": 5.25,
       "floor_label": "Put Wall (5.25)",
-      "put_wall_status_desc": "Put Wall支持中: 現在値(5.4505)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。"
+      "put_wall_status_desc": "Put Wall支持中: 現在値(5.5135)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
       "close": 5.455,
@@ -834,8 +835,8 @@
     "signals": [
       "【2026年数理サイクル】チャート82 (p.75): 年間高値トライ",
       "【GEXレジーム】Negative Gamma（高ボラティリティ警戒、ストップ狩り・急変動警戒）",
-      "【GEX防衛構造】Put Wall支持中: 現在値(5.4505)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】弱気パーフェクトオーダー（現在値 5.4505 < EMA20:5.484 < EMA50:5.7859 下落トレンド継続）"
+      "【GEX防衛構造】Put Wall支持中: 現在値(5.5135)はPut Wall(5.25)の上にあり、強固な機関買い支え床として機能。",
+      "【トレンドフォロー】中期下落トレンド（EMA20:5.484 < EMA50:5.7859）"
     ],
     "trade_plans": {},
     "trade_plan": null
@@ -1700,7 +1701,7 @@
     "action_label": "様子見 / 監視継続",
     "badge_color": "#8e918f",
     "score": -2.0,
-    "spot_price": 106.06,
+    "spot_price": 105.765,
     "cot_summary": {
       "date": "2026-12-21",
       "commercial_index": 10.8,
@@ -1715,13 +1716,13 @@
     "gex_summary": {
       "regime": "● POSITIVE GAMMA REGIME (押し目買い優位)",
       "is_positive": true,
-      "zero_gamma": 104.5259,
+      "zero_gamma": 104.494,
       "put_wall": 104.0,
       "call_wall": 105.0,
       "put_wall_inverted": false,
       "effective_floor": 104.0,
       "floor_label": "Put Wall (104.0)",
-      "put_wall_status_desc": "Put Wall支持中: 現在値(106.06)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。"
+      "put_wall_status_desc": "Put Wall支持中: 現在値(105.765)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。"
     },
     "technicals": {
       "close": 106.06,
@@ -1756,8 +1757,8 @@
       "【COT過熱売り】商業筋COT指数 10.8% ＆ ファンドロング過多 89.4%",
       "【2026年数理サイクル】チャート74 (p.69): 年末ドル需要一巡の軟調地合い",
       "【GEXレジーム】Positive Gamma（ボラティリティ安定、Put Wall (104.0)による下値支持が強固）",
-      "【GEX防衛構造】Put Wall支持中: 現在値(106.06)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。",
-      "【トレンドフォロー】強気パーフェクトオーダー（現在値 106.06 > EMA20:105.4127 > EMA50:104.0549 上昇トレンド継続）",
+      "【GEX防衛構造】Put Wall支持中: 現在値(105.765)はPut Wall(104.0)の上にあり、強固な機関買い支え床として機能。",
+      "【トレンドフォロー】強気パーフェクトオーダー（現在値 105.765 > EMA20:105.4127 > EMA50:104.0549 上昇トレンド継続）",
       "【モメンタム追随】20日ドンチャン高値（106.65）ブレイクアウト圏"
     ],
     "trade_plans": {},
